@@ -1,0 +1,16 @@
+{
+  "name": "agent-harness-kit",
+  "description": "File-based memory for AI agents that work on the same project for months.",
+  "owner": {
+    "name": "TrustForge Solutions",
+    "url": "https://t-forge.net"
+  },
+  "plugins": [
+    {
+      "name": "agent-harness-kit",
+      "description": "Five skills that set up and keep a project memory on disk: setup, boot, record, error, close.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

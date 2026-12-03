@@ -7,10 +7,13 @@ description: Set up the file-based project memory (shared index, error base, pro
 
 Give this project a memory that outlives your session, on disk, in two levels. Keep it small: the owner fills it over time.
 
+## Where the kit is
+Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Otherwise: the folder where the owner put this repository. Below, `<KIT>` is that folder.
+
 ## Steps
 1. Find ROOT (the folder that holds the owner's projects). No access to it? Ask the owner to connect it; do not work around it.
-2. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy `templates/shared/` in.
-3. Create `<ROOT>\<project>\` and `<project>\backups\`; copy `templates/project/` in. Check that both backups folders exist before going on.
+2. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy `<KIT>/templates/shared/` in, plus `<KIT>/AGENTS.md` (agents without skills read it there).
+3. Create `<ROOT>\<project>\` and `<project>\backups\`; copy `<KIT>/templates/project/` in. Check that both backups folders exist before going on.
 4. Never overwrite a file that exists: an existing file is history.
 5. Fill PROJECT_INSTRUCTIONS.md from what you can read (README, docs, the request). Ask the owner only what you cannot find: purpose, who decides, folders, rules they already follow.
 6. First agenda entry: date and time from the clock, "harness created", the owner's request word for word.

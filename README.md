@@ -53,10 +53,16 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 
 ## Use it
 
-1. Copy `AGENTS.md`, `templates/` and `docs/` into the root folder that holds your projects.
-2. With Claude Code, copy `skills/` into `~/.claude/skills/` (every project) or into `.claude/skills/` of one project.
-3. Tell your agent: *"Set up the harness for this project."* Without the skills: *"Read AGENTS.md and set up the harness for this project."*
-4. Answer what it asks about the project. From then on, start every session with: *"Boot."*
+**Claude Code** (the five skills install as a plugin):
+```
+/plugin marketplace add ZZtopBR/agent-harness-kit
+/plugin install agent-harness-kit@agent-harness-kit
+```
+Always-on cost: about 458 tokens per session, as projected by `claude plugin details`.
+
+Then, in your project: *"Set up the harness for this project."* Answer what it asks. From then on, start every session with: *"Boot."*
+
+**Any other agent** (Copilot, Cursor, Codex): put this repository anywhere on disk and tell the agent: *"Read AGENTS.md in `<that folder>` and set up the harness for this project."* Setup copies `AGENTS.md` into `<ROOT>/shared/`, so later sessions find it there.
 
 No dependencies: plain Markdown that any agent can read and edit. The bell script is optional.
 

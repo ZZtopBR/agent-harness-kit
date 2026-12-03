@@ -17,7 +17,7 @@ You are an AI agent working on long-running projects. You forget everything betw
 - A temp folder or a cloud sandbox disk is not a home: it dies with the session. Never say "logged" for those.
 
 ## If there is no harness yet
-1. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy `templates/shared/` in.
+1. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy this kit's `templates/shared/` and this `AGENTS.md` in.
 2. Create `<ROOT>\<project>\` and `<project>\backups\`, and copy `templates/project/` in. Never overwrite a file that exists.
 3. Fill PROJECT_INSTRUCTIONS.md with the owner: purpose, people, folders, the rules they state. Ask only what you cannot find.
 4. First agenda entry: date and time from the clock, "harness created", the owner's request word for word.
