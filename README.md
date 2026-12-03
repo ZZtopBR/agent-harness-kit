@@ -25,27 +25,40 @@ flowchart TB
 
 ## What is inside
 
+The memory lives on disk, in two levels: one `shared/` folder for every project, and one folder per project.
+
+```
+<ROOT>/
+  shared/      index, troubleshooting, processes, tools, accomplishments, backups/
+  <project>/   PROJECT_INSTRUCTIONS, agenda, decisions, resume, plans/, backups/
+  <app>/       code only
+```
+
 | File | What it holds | When the agent reads it |
 |---|---|---|
-| [`AGENTS.md`](AGENTS.md) | How to set up and keep the harness | First, always |
-| [`templates/PROJECT_INSTRUCTIONS.md`](templates/PROJECT_INSTRUCTIONS.md) | Purpose, folders, principles, boot, triggers, closing | Every session |
-| [`templates/agenda.md`](templates/agenda.md) | Live log; the owner's words verbatim | Tail at boot; written all the time |
-| [`templates/decisions.md`](templates/decisions.md) | Numbered rules with their origin; next-number table | Before any rule-bound task |
-| [`templates/troubleshooting.md`](templates/troubleshooting.md) | Errors: symptom, cause, fix, prevention | Before solving any error |
-| [`templates/processes.md`](templates/processes.md) | Step-by-step for recurring tasks, by number | Before the task |
-| [`templates/index.md`](templates/index.md) | Where every file is, full paths | Before looking for a file |
-| [`templates/accomplishments.md`](templates/accomplishments.md) | What was produced and measured; CV base | When something is worth a CV line |
-| [`templates/tools.md`](templates/tools.md) | Tools and servers: use, limits, traps | Before the first use of a tool |
-| [`templates/resume.md`](templates/resume.md) | Context, pending items, what to read first | At boot; rewritten at close |
-| [`docs/rules.md`](docs/rules.md) | The ten rules that make it work, and why | Once, and when in doubt |
+| [`AGENTS.md`](AGENTS.md) | How to set up and keep the harness, for any agent | First, always |
+| [`skills/`](skills/) | Five Claude Code skills: harness-setup, harness-boot, harness-record, harness-error, harness-close | They trigger by themselves |
+| [`templates/project/PROJECT_INSTRUCTIONS.md`](templates/project/PROJECT_INSTRUCTIONS.md) | Generic instructions in three layers (fixed, project, environment); a top paragraph that calls the skills | Every session |
+| [`templates/project/agenda.md`](templates/project/agenda.md) | Live log; the owner's words verbatim | Tail at boot; written all the time |
+| [`templates/project/decisions.md`](templates/project/decisions.md) | Numbered rules with their origin; next-number table | Before any rule-bound task |
+| [`templates/project/resume.md`](templates/project/resume.md) | Where we stopped, pending items (ran, read or assumed), what to read first | At boot; rewritten at close |
+| [`templates/shared/troubleshooting.md`](templates/shared/troubleshooting.md) | Errors of every project: symptom, cause, fix, prevention; rules for several projects writing in one file | Before solving any error |
+| [`templates/shared/processes.md`](templates/shared/processes.md) | Step-by-step for recurring tasks, by number | Before the task |
+| [`templates/shared/index.md`](templates/shared/index.md) | Where every file is, full paths, one section per project | Before looking for a file |
+| [`templates/shared/tools.md`](templates/shared/tools.md) | Tools and servers: board, use, limits, traps, forbidden | Before the first use of a tool |
+| [`templates/shared/accomplishments.md`](templates/shared/accomplishments.md) | What was produced and measured; CV base | When something is worth a CV line |
+| [`docs/rules.md`](docs/rules.md) | The 13 rules that make it work, and why | Once, and when in doubt |
+| [`docs/tools-setup.md`](docs/tools-setup.md) | The minimum tools; how to add and test an MCP server | When setting up |
+| [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
 
 ## Use it
 
-1. Copy this repository's `AGENTS.md` and `templates/` into your project.
-2. Tell your agent: *"Read AGENTS.md and set up the harness for this project."*
-3. Answer what it asks about the project. From then on, start every session with: *"Boot."*
+1. Copy `AGENTS.md`, `templates/` and `docs/` into the root folder that holds your projects.
+2. With Claude Code, copy `skills/` into `~/.claude/skills/` (every project) or into `.claude/skills/` of one project.
+3. Tell your agent: *"Set up the harness for this project."* Without the skills: *"Read AGENTS.md and set up the harness for this project."*
+4. Answer what it asks about the project. From then on, start every session with: *"Boot."*
 
-No code, no dependencies: plain Markdown that any agent can read and edit.
+No dependencies: plain Markdown that any agent can read and edit. The bell script is optional.
 
 ## Why it works
 

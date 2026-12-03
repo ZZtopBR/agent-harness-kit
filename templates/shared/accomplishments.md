@@ -1,5 +1,6 @@
 # ACCOMPLISHMENTS: the fact base for the CV, the profile and the portfolio
 <!-- MARK_ACC_TOP -->
+> Shared by every project: one CV, many projects. Rules for several projects writing here: `troubleshooting.md`, MARK_TS_SHARED_RULES.
 What was PRODUCED, with the numbers that were MEASURED. This file feeds, in this order: CV → online profiles → portfolio. Nothing goes outward without passing through here first.
 
 ## How the agent uses this file <!-- MARK_ACC_HOW -->
