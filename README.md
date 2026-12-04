@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.png" alt="agent-harness-kit: the right way to start a project with Claude" width="100%">
-</p>
+![agent-harness-kit: the right way to start a project with Claude](assets/banner.png)
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square&labelColor=161b22"></a>
@@ -41,9 +39,7 @@ With a connected folder (Claude Desktop), the files live on disk. On the web, th
 
 ## How it works
 
-<p align="center">
-  <img src="assets/cascade.png" alt="The cascade: your prompt, kickstart, PROJECT_INSTRUCTIONS and the plan; while working the agent files what you say into decisions, what it does into the agenda and processes, errors into troubleshooting and new files into the index; at close it writes resume.md and the next Boot picks up the next block" width="100%">
-</p>
+![The cascade: your prompt, kickstart, PROJECT_INSTRUCTIONS and the plan; while working the agent files what you say into decisions, what it does into the agenda and processes, errors into troubleshooting and new files into the index; at close it writes resume.md and the next Boot picks up the next block](assets/cascade.png)
 
 1. **You ask.** *"I want to make a webpage for my shop."* In any chat.
 2. **Kickstart proposes** the project, its instructions and the first plan. You approve; it creates the files. The structure comes with the kit: nobody asks you about folders.
