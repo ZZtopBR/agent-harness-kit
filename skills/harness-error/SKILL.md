@@ -13,6 +13,7 @@ Most errors come back, often in another project. Search before you solve; record
 3. Found it: apply the recorded fix and say which entry you used.
 
 ## After solving
+A fix the owner tells you counts: record it the same way.
 Append an entry at the end of its technical section (not a project section). Take the number from the "Next free" line, re-read right before, and move it in the same edit. Never rewrite the file.
 
     ### TS-<n> — <symptom in one line> (<date>) <!-- MARK_TS_<n> -->

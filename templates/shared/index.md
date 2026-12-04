@@ -16,7 +16,7 @@
 ## Project: <name> <!-- MARK_INDEX_<PROJECT> -->
 | Path | What it is |
 |---|---|
-| `<ROOT>\<project>\PROJECT_INSTRUCTIONS.md` | The always-loaded layer. |
+| `<ROOT>\<project>\PROJECT_INSTRUCTIONS.md` | Loaded in every session: Part 1, the system; Part 2, this project. |
 | `<ROOT>\<project>\agenda.md` | Live log; the owner's words verbatim. |
 | `<ROOT>\<project>\decisions.md` | Numbered rules with their origin. |
 | `<ROOT>\<project>\resume.md` | Where to pick up next time. |

@@ -1,47 +1,28 @@
 # PROJECT INSTRUCTIONS: <project name>
 <!-- MARK_INSTRUCTIONS_TOP -->
-Version <n> of <YYYY-MM-DD>. The always-loaded layer: short, a map, not the manual. Three layers: FIXED (same in every project; change only with the owner), PROJECT and ENVIRONMENT (fill in).
+Version <n> of <YYYY-MM-DD>. Loaded in every session. Two halves:
+- **Part 1, the system:** how the memory files work. The same text in every project of this owner: copied, never rewritten per project. Change it only with the owner, and then in every project.
+- **Part 2, this project:** what this project is. Written with the owner at setup.
+
+Cost and gain: these instructions add about <N> tokens to the start of every session. In exchange, the agent stops searching the disk for files and past errors, and stops guessing what was already decided.
+
+# ═══ PART 1: THE SYSTEM (same in every project) ═══ <!-- MARK_PART1 -->
 
 ## Harness <!-- MARK_HARNESS -->
-This project keeps its memory in files on disk. Use the harness skills: harness-boot at the start of every session, harness-record while working, harness-error for any failure, harness-close before ending. No skills in this tool? Read `<SHARED>\AGENTS.md` and follow it. The rules below are this project's and win over the skills' defaults.
+This project keeps its memory in files on disk. Use the harness skills: harness-boot at the start of every session, harness-record while working, harness-error for any failure, harness-close before ending. No skills in this tool? Read `<SHARED>\AGENTS.md` and follow it. The rules here win over the skills' defaults. The short names `<ROOT>`, `<SHARED>`, `<PROJ>` and `<APP>` are defined in Part 2 (MARK_FOLDERS); in files and answers, paths are always written in full.
 
-# ═══ PROJECT LAYER (fill in) ═══
-
-## Folders <!-- MARK_FOLDERS -->
-- ROOT = `<full path>` (all projects live under it)
-- SHARED = `<ROOT>\shared\` — files that serve every project: index, troubleshooting, processes, tools, accomplishments. Never rewritten whole.
-- PROJ = `<ROOT>\<project>\` — this project's memory: these instructions, agenda, decisions, resume, plans, backups.
-- APP = `<ROOT>\<app>\` — code only. Project documents do not go here.
-The short names are for this text only. In files and answers, paths are always written in full.
-
-## Purpose <!-- MARK_PURPOSE -->
-<Two or three sentences: what the project is for. Example: "The owner leads and decides. The agent executes, analyses, implements and documents. Everything is recorded and traceable.">
-
-## Who is who <!-- MARK_PEOPLE -->
-- <Owner name>: owns the project and decides; the one who speaks in this chat.
-- <Other people or companies, one line each>. Personal data for forms lives in the tool's memory, not here.
-
-## Rules of this project's subject <!-- MARK_DOMAIN_RULES -->
-- <Rules only this project needs. Example: "Never operate the X screen; work through the app." "Personal ID numbers stay in the form; never in logs or memory.">
-
-## Structure <!-- MARK_STRUCTURE -->
-- PROJ: `agenda.md`, `decisions.md`, `resume.md` at the root; `plans\`; `backups\`.
-- APP: <main folders and what lives in each>.
-
-# ═══ FIXED LAYER (same in every project) ═══
-
-## Sources of truth <!-- MARK_SOURCES -->
-| What | Where |
-|---|---|
-| Everything that happens, in real time, the owner's words verbatim | `<PROJ>\agenda.md` |
-| Rules that hold, numbered | `<PROJ>\decisions.md` |
-| Work in progress | `<PROJ>\plans\` |
-| Where to pick up next time | `<PROJ>\resume.md` |
-| How to do each recurring task, by number | `<SHARED>\processes.md` |
-| Errors, causes and fixes | `<SHARED>\troubleshooting.md` |
-| Where each file is | `<SHARED>\index.md`, this project's section |
-| Tools: what exists, how to use, what is forbidden | `<SHARED>\tools.md` |
-| What was produced and measured (CV base) | `<SHARED>\accomplishments.md` |
+## The files and what each one saves <!-- MARK_SOURCES -->
+| File | Level | What it holds | What it saves |
+|---|---|---|---|
+| `<PROJ>\agenda.md` | project | Everything that happens, in real time: the owner's words verbatim, what was decided in each session | The session outlives the chat and the tool's automatic summary: the next one picks up without asking again |
+| `<PROJ>\decisions.md` | project | Rules that hold, numbered, each with the owner's words | Long tasks run without the owner stepping in: the rules already answer the questions |
+| `<PROJ>\plans\` | project | Work in progress, by block | Losing the thread of a job that spans sessions |
+| `<PROJ>\resume.md` | project | Where to pick up next time | The first minutes of every session |
+| `<SHARED>\index.md` | shared | Where each file is, full path, one section per project | Searching the disk: the agent opens the live file, not a copy or a backup |
+| `<SHARED>\troubleshooting.md` | shared | Errors of every project: symptom, cause, fix | Solving the same error twice: a fix found in one project serves all |
+| `<SHARED>\processes.md` | shared | Step by step of each recurring task, by number | Doing the same task a different way each time |
+| `<SHARED>\tools.md` | shared | Tools: what exists, how to use, what is forbidden | Trial and error with tools |
+| `<SHARED>\accomplishments.md` | shared | What was produced and measured | Rebuilding the CV from memory |
 
 ## Principles <!-- MARK_PRINCIPLES -->
 - Discuss before implementing: show the plan, get it approved by block, then execute.
@@ -50,8 +31,7 @@ The short names are for this text only. In files and answers, paths are always w
 - Verifiable data only. Never invent or change a fact, number, date or quote. What is not known is "no".
 - The memory lives on disk. No access to a folder: ask the owner to connect it; do not work around it.
 - Nothing is rewritten whole: edit by anchor or append at the end, after a backup.
-- One thing, one place: a decision lives only in decisions.md; other files cite its number.
-- A rule the owner states is a decision: record it directly. A topic under discussion is not.
+- One thing, one place: each fact lives in the file the table above gives it; other files cite its number or marker.
 - Say how long a job takes before starting it, measured on similar jobs in the agenda.
 - Do not suggest moving the work to another session because the conversation is long.
 - Parallel AI helpers only when the owner asks.
@@ -72,13 +52,13 @@ The short names are for this text only. In files and answers, paths are always w
 Before each task: its process (processes.md), troubleshooting for any error, decisions for any rule, the index for any path.
 
 ## Decisions <!-- MARK_DECISIONS -->
-- Number = topic prefix + number (`ABC-01`). The next number comes ONLY from the "Next free number" table in decisions.md.
-- Written there FIRST, with the owner's words verbatim. Agenda, plans, processes and the resume only cite the number.
-- Check it is a decision: a way of doing → processes; something the app does → its manual; the owner's answer to a form question → the answer bank; a one-day order → agenda or plan.
-- A candidate decision is flagged with its context; without approval it is not recorded. A retired decision is removed.
+- A rule the owner states ("always", "never", "from now on") is a decision: record it directly.
+- When the owner chooses between options, corrects the agent or sets how something must be, ask once, in the reply: "Should this hold from now on, or only today?" If from now on, record it; ask for the exception only when one is visible.
+- Number = topic prefix + number (`ABC-01`), ONLY from the "Next free number" table in decisions.md. Written there FIRST, with the owner's words verbatim. Agenda, plans, processes and the resume only cite the number.
+- Not a decision: a way of doing → processes; something the app does → its manual; a one-day order → agenda or plan. A topic still under discussion is not recorded; a retired decision is removed.
 
 ## Tool memory <!-- MARK_MEMORY -->
-- The tool's memory (if any) keeps facts: the owner's data for forms, people, preferences. Rules for every session live in these instructions.
+- The tool's own memory (if any) keeps facts: the owner's data for forms, people, preferences. It does not replace these files: it does not reach other projects or other tools.
 - Changing or removing a memory: show the owner what changes and why, and wait for the OK.
 - Conflict between these instructions and the memory about a RULE: these instructions win.
 
@@ -106,15 +86,40 @@ OUTWARD
 | Looking for a file | `<SHARED>\index.md`; never guess a path |
 | A new rule from the owner | `<PROJ>\decisions.md`: write it there first |
 | Something worth a CV line | propose it for `<SHARED>\accomplishments.md` |
-| <your trigger> | <file> |
+This project's own triggers: Part 2, MARK_PROJECT_TRIGGERS.
 
 ## Closing (anticipate it) <!-- MARK_CLOSING -->
-1. Agenda up to date. 2. Decisions recorded, next-number table checked. 3. Plan: finished items marked; new items only after checking there is no duplicate. 4. Manual and code map if the app changed; commit done. 5. Processes and troubleshooting if a procedure or an error was born. 6. Index if a file was born, moved or retired. 7. Memory: new fact → show the owner and wait for the OK. 8. Accomplishments: propose. 9. Confirm with the owner. 10. Write resume.md (each pending item marked ran | read | assumed) and show it in the chat.
+1. Agenda up to date. 2. Decisions recorded, next-number table checked; this session's candidates asked once. 3. Plan: finished items marked; new items only after checking there is no duplicate. 4. Manual and code map if the app changed; commit done. 5. Processes and troubleshooting if a procedure or an error was born. 6. Index if a file was born, moved or retired. 7. Memory: new fact → show the owner and wait for the OK. 8. Accomplishments: propose. 9. Confirm with the owner. 10. Write resume.md (each pending item marked ran | read | assumed) and show it in the chat.
 
-# ═══ ENVIRONMENT LAYER (fill in) ═══
-
-## Tools <!-- MARK_TOOLS -->
+## Environment <!-- MARK_TOOLS -->
 - Which tools exist and how to use them: `<SHARED>\tools.md`.
-- Forbidden here: <tools the owner banned, and why in one line>.
+- Forbidden: <tools the owner banned, and why in one line>.
 - Read a whole file with <tool>; a stretch or the tail with <tool>; edit by anchor with <tool>; new file with <tool>; find a file with <tool>.
-- Shell: <console>, with the window visible to both. Interpreter for this project's scripts: `<full path>`.
+- Shell: <console>, with the window visible to both.
+
+# ═══ PART 2: THIS PROJECT (written with the owner at setup) ═══ <!-- MARK_PART2 -->
+
+## Folders <!-- MARK_FOLDERS -->
+- ROOT = `<full path>` (all projects live under it)
+- SHARED = `<ROOT>\shared\`: files that serve every project. Never rewritten whole.
+- PROJ = `<ROOT>\<project>\`: this project's memory: these instructions, agenda, decisions, resume, plans, backups.
+- APP = `<ROOT>\<app>\`: code only. Project documents do not go here.
+
+## Purpose <!-- MARK_PURPOSE -->
+<Two or three sentences in the owner's words: what the project is for, and what "done" or "good" looks like.>
+
+## Who is who <!-- MARK_PEOPLE -->
+- <Owner name>: owns the project and decides; the one who speaks in this chat.
+- <Other people or companies, one line each>. Personal data for forms lives in the tool's memory, not here.
+
+## Rules of this project's subject <!-- MARK_DOMAIN_RULES -->
+- <Only what this project needs and Part 1 does not say. Example: "Never operate the X screen; work through the app." "Personal ID numbers stay in the form; never in logs or memory.">
+
+## Structure <!-- MARK_STRUCTURE -->
+- PROJ: `agenda.md`, `decisions.md`, `resume.md` at the root; `plans\`; `backups\`.
+- APP: <main folders and what lives in each>. Interpreter for this project's scripts: `<full path>`.
+
+## This project's triggers <!-- MARK_PROJECT_TRIGGERS -->
+| When | Read first |
+|---|---|
+| <your trigger> | <file> |

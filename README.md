@@ -2,7 +2,7 @@
 
 **A file-based memory for AI agents that work on the same project for months.** Templates, rules and an `AGENTS.md` that any coding agent (Claude, Copilot, Cursor, Codex) can follow to set the system up and keep it.
 
-An AI agent forgets everything between sessions. Without a system around it, every session starts from zero and repeats old mistakes. This kit is that system, extracted from real use: it has carried one-person, human + AI projects across hundreds of sessions, with a log of 760+ numbered decisions and an error base of about 350 entries, the agent's own mistakes among them. It was applied beyond code: operations, contracts, finance and content.
+An AI agent forgets everything between sessions. Without a system around it, every session starts from zero and repeats old mistakes. This kit is that system, extracted from real use: it has carried one-person, human + AI projects across hundreds of sessions, with 587 live decisions in its largest project and one error base of 462 entries shared by all of them, the agent's own mistakes among them. It was applied beyond code: operations, contracts, finance and content.
 
 ## The idea
 
@@ -38,7 +38,8 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 |---|---|---|
 | [`AGENTS.md`](AGENTS.md) | How to set up and keep the harness, for any agent | First, always |
 | [`skills/`](skills/) | Five Claude Code skills: harness-setup, harness-boot, harness-record, harness-error, harness-close | They trigger by themselves |
-| [`templates/project/PROJECT_INSTRUCTIONS.md`](templates/project/PROJECT_INSTRUCTIONS.md) | Generic instructions in three layers (fixed, project, environment); a top paragraph that calls the skills | Every session |
+| [`templates/project/PROJECT_INSTRUCTIONS.md`](templates/project/PROJECT_INSTRUCTIONS.md) | Instructions in two halves: Part 1, the system (copied, the same in every project); Part 2, this project (written with the owner at setup) | Every session |
+| [`templates/project/POINTER.md`](templates/project/POINTER.md) | A short block that setup adds to `CLAUDE.md` and `AGENTS.md` in the code folder, so every new session finds the harness | Loaded by the tool itself |
 | [`templates/project/agenda.md`](templates/project/agenda.md) | Live log; the owner's words verbatim | Tail at boot; written all the time |
 | [`templates/project/decisions.md`](templates/project/decisions.md) | Numbered rules with their origin; next-number table | Before any rule-bound task |
 | [`templates/project/resume.md`](templates/project/resume.md) | Where we stopped, pending items (ran, read or assumed), what to read first | At boot; rewritten at close |
@@ -50,6 +51,20 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 | [`docs/rules.md`](docs/rules.md) | The 13 rules that make it work, and why | Once, and when in doubt |
 | [`docs/tools-setup.md`](docs/tools-setup.md) | The minimum tools; how to add and test an MCP server | When setting up |
 | [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
+
+## What each file saves you
+
+Measured in real use, December 2026, in one owner's projects.
+
+| File | Level | Without it | With it |
+|---|---|---|---|
+| `index` | shared | The agent searches the disk every time, and may open a copy or a backup | 2,106 paths in one file. A disk search for one decisions file returned 131 files (copies and backups); the index names the live one |
+| `decisions` | project | The agent stops to ask the owner, or guesses | 587 live decisions in one project; the owner reports 30-minute prompts that run without stepping in |
+| `agenda` | project | The session ends with the chat; the tool's automatic summary keeps only part | 2,538 lines in one project; work picked up after an automatic summary without asking the owner again |
+| `troubleshooting` | shared | Each project solves the same error again | 462 entries, one file for every project; an error in one project was already solved in another project's entry |
+| `PROJECT_INSTRUCTIONS` | project | Every session starts from zero | About 2,500 tokens (the empty template) at the start of each session, paid back in the searches and guesses above |
+
+Why not the tool's own memory? Claude Code's auto memory loads the first 200 lines or 25 KB of its index at session start, and it is kept per project and per machine ([docs](https://code.claude.com/docs/en/memory)). It does not reach other projects or other tools, so an error solved in one project stays there. The kit's shared files do.
 
 ## Use it
 
