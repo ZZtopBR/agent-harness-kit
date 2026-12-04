@@ -35,4 +35,4 @@ Menu names change over time; if one is not where this page says, the two pages a
 
 ## Rebuild the ZIPs
 
-After changing a skill or a template: `python scripts/build_chat_zips.py` from the repository root.
+After changing a skill or a template: `python scripts/build_chat_zips.py` from the repository root. Then `python scripts/check_kit.py` (needs `pip install pyyaml`) confirms the ZIPs match the skills; GitHub runs the same check on every push.

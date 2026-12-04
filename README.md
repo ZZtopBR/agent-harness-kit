@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square&labelColor=161b22"></a>
+  <a href="https://github.com/ZZtopBR/agent-harness-kit/actions/workflows/check.yml"><img alt="Checks" src="https://img.shields.io/github/actions/workflow/status/ZZtopBR/agent-harness-kit/check.yml?branch=main&style=flat-square&labelColor=161b22&label=checks"></a>
   <a href="#claude-code-and-similar-agents"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-ffcf4a?style=flat-square&labelColor=161b22"></a>
   <a href="#claude-chat"><img alt="Claude chat skills" src="https://img.shields.io/badge/Claude%20chat-skills-ffcf4a?style=flat-square&labelColor=161b22"></a>
   <a href="AGENTS.md"><img alt="AGENTS.md for Cursor, Copilot, Codex" src="https://img.shields.io/badge/AGENTS.md-Cursor%20%C2%B7%20Copilot%20%C2%B7%20Codex-c6ff3d?style=flat-square&labelColor=161b22"></a>
@@ -97,6 +98,7 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 | [`docs/claude-chat.md`](docs/claude-chat.md) | Claude chat: install, where the files live | When installing in the chat |
 | [`docs/tools-setup.md`](docs/tools-setup.md) | The minimum tools; how to add and test an MCP server | When setting up |
 | [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
+| [`scripts/`](scripts/) | `build_chat_zips.py` rebuilds the chat ZIPs; `check_kit.py` checks skills, plugin, ZIPs and links, on every push | After changing a skill or a template |
 
 ## Why it works
 
