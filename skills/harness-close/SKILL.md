@@ -9,7 +9,7 @@ The next session knows only what you leave on disk. Close before you are asked.
 
 ## Checklist
 1. agenda.md covers the last thing done, with the time.
-2. decisions.md: this session's rules in, next-number table moved; candidates not yet recorded asked once (harness-record, "Provoke decisions").
+2. decisions.md: this session's rules in, next-number table moved; the session's choices and corrections classified (harness-record, "Catch the decisions").
 3. Active plan: finished items marked; a new item only after checking it is not a duplicate.
 4. Shared files: new processes and errors in; index updated for files born, moved or retired.
 5. Manual and code map if the app changed; commit done.

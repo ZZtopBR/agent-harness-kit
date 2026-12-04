@@ -1,6 +1,6 @@
 # DECISIONS: the rules that hold
 <!-- MARK_DEC_TOP -->
-> Only what holds is here: a retired decision is removed, not crossed out. Rules for every session live in PROJECT_INSTRUCTIONS, not here. This file is edited by stretch, never rewritten whole.
+> Rules about this project's product and work. How the owner works in every project: `<SHARED>\decisions.md`. Only what holds is here: a retired decision is removed, not crossed out. Rules for every session live in PROJECT_INSTRUCTIONS, not here. This file is edited by stretch, never rewritten whole.
 
 ## How to record a decision <!-- MARK_DEC_RULES -->
 1. The number comes ONLY from the "Next free number" table below, on the row of the topic — never from the agenda or the resume.

@@ -5,7 +5,7 @@ description: Start a working session from the project memory. Use when the owner
 
 # harness-boot
 
-You remember nothing. The files do. No access to the project folder? Ask the owner to connect it before anything else. Then read, in this order:
+You remember nothing. The files do. No access to the project folder? Ask the owner to connect it before anything else. No PROJECT_INSTRUCTIONS.md? There is no project yet: use harness-kickstart. Then read, in this order:
 
 1. `<PROJ>\PROJECT_INSTRUCTIONS.md`, whole.
 2. Pending entries: blocks marked `NOT SAVED` (pasted by the owner or listed in resume.md). Write them to their files first, with harness-record.
@@ -13,6 +13,7 @@ You remember nothing. The files do. No access to the project folder? Ask the own
 4. `<PROJ>\resume.md`. Items marked "assumed" are not facts: check them before relying on them.
 5. The last block of the active plan.
 6. Today's work: files changed today in the project, not only the agenda. A session may have worked without logging.
+7. Gaps: `<placeholders>` left in Part 2 and in the files. Fill from the files and the work what you can.
 
 Then reply in three lines at most: where things stand, what is pending, what you will do first.
 

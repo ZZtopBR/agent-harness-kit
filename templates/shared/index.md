@@ -11,6 +11,7 @@
 | `<ROOT>\shared\processes.md` | Step by step for recurring tasks, by number. |
 | `<ROOT>\shared\tools.md` | Tools: what exists, how to use, what is forbidden. |
 | `<ROOT>\shared\accomplishments.md` | What was produced and measured; CV base. |
+| `<ROOT>\shared\decisions.md` | How the owner works, in every project: numbered rules with their origin. |
 | `<ROOT>\shared\backups\` | Copies taken before editing a shared file. |
 
 ## Project: <name> <!-- MARK_INDEX_<PROJECT> -->

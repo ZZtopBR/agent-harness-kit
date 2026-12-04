@@ -1,0 +1,54 @@
+---
+name: harness-kickstart
+description: Turn the owner's first prompt ("I want to make a webpage for my shop", "help me build…") into a project with a memory that outlives the chat. Propose the project, its instructions and its first plan, then create the files. Use when a request is bigger than one session and there is no project yet (a free chat is fine), when the owner says "kickstart" or "set up the harness", or when harness-boot finds no harness.
+---
+
+# harness-kickstart
+
+Everything starts with the owner's prompt. The structure and the files come with the kit: never ask the owner about them. Work as you always do; the kit only says where each piece of the output goes.
+
+## Where the kit is
+Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Otherwise: the folder where the owner put this repository. Below, `<KIT>` is that folder.
+
+## 1. From the prompt to a proposal
+- Read the prompt. Clear enough to tell what is being built? Propose now. If not, clarify what you need the way you always would; do not assume.
+- A small one-off request does not need a project: say so and just do it. Suggest a project when the work is bigger than one session.
+- The proposal, in the chat, short: the project's name; what it delivers and what "done" looks like; the first plan in blocks (what each block delivers); where it will live; and the cost line: "These instructions load at the start of every session: about <N> tokens. In exchange I stop searching for files and past errors, and stop guessing what you already decided." N = characters of the instructions ÷ 4; measure, do not guess.
+- The owner approves or corrects. Nothing is created before the OK.
+
+## 2. The instructions
+- **Part 1 (the system):** copied, never written. From another project's PROJECT_INSTRUCTIONS.md under ROOT when one exists (it carries the owner's adjustments); otherwise from `<KIT>/templates/project/PROJECT_INSTRUCTIONS.md`, with the owner-wide blanks (language, tools) filled once from what you can see.
+- **Part 2 (this project):** written from the prompt and the proposal. The prompt goes in verbatim. What you do not know stays a `<placeholder>`: a gap you fill from the work, not a question.
+- Tell the owner how it works where they are:
+  - Claude Code, or Claude Desktop with a folder: the files go on disk (step 3); the pointer block makes every new session find them.
+  - A chat project (a Claude.ai project or similar): the instructions go in the project's instructions field. The files need a folder the agent can write to; until there is one, entries go out as `NOT SAVED` blocks (harness-record).
+  - Copilot, Cursor, Codex: the files on disk, and the pointer in `AGENTS.md`.
+
+## 3. Create the files (after the OK)
+1. Find ROOT (the folder that holds the owner's projects). No access to it? Ask the owner to connect it; do not work around it.
+2. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy `<KIT>/templates/shared/` in, plus `<KIT>/AGENTS.md` (agents without skills read it there).
+3. Create `<ROOT>\<project>\` and `<project>\backups\`; copy `<KIT>/templates/project/` in. Check that both backups folders exist before going on. Never overwrite a file that exists: an existing file is history.
+4. PROJECT_INSTRUCTIONS.md: Part 1 copied, Part 2 written.
+5. The first plan in `<PROJ>\plans\`: one block per delivery (`plans\README.md`).
+6. What the owner already said that holds goes to decisions; harness-record says which file.
+7. First agenda entry: date and time from the clock, "project created", the owner's prompt word for word.
+8. In the project's code folder (the folder the agent is opened in), add the pointer block from `<KIT>/templates/project/POINTER.md`, filled with the full paths: at the end of `CLAUDE.md` (Claude Code loads it in every session) and of `AGENTS.md` (Copilot, Cursor, Codex). Create the file if it does not exist; never rewrite an existing one.
+9. Add a section for this project to `shared\index.md` and register every file you created, full path.
+10. Tell the owner the word that starts every session: "Boot." From here the cascade runs (PROJECT_INSTRUCTIONS.md, MARK_CASCADE).
+
+## Yours, not the owner's
+- The system: structure, files, folders, where each thing goes. It comes with the kit.
+- Classifying: rules come from what the owner says and corrects; processes are mapped as you work; universal or project-only is your call. Interpret, classify, record; do not turn any of it into a question.
+
+## Wrong / right (real cases)
+Wrong: this kit's own first draft opened with seven questions: purpose, who decides, folders, what must never happen, what is decided, what repeats, which tools. The owner rejected it: most of it cannot be answered by someone who is not an expert, and the rest the agent can find or map.
+Right: start from the prompt and propose the project. The agent clarifies what it needs as it always does; the kit only organizes where the output goes.
+
+Wrong: an edit began with "back up first"; the copy failed because the backups folder did not exist, and the edit went ahead without a copy.
+Right: kickstart creates both backups folders and checks them. An edit whose backup fails stops.
+
+## Never
+- Overwrite an existing file, or another project's section in `shared\`.
+- Rewrite Part 1 for one project. A change to Part 1 is made with the owner, in every project.
+- Put a password, token or key in any harness file.
+- Invent purpose, rules or people. Unknown stays a `<placeholder>`.
