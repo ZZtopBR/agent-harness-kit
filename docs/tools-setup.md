@@ -36,7 +36,7 @@ Check the server's own page for its exact command and arguments; they differ per
 ## 4. Test each tool, then record it
 1. One **read-only** call per tool (list a folder, read a small file, search one word). A test never sends or publishes anything.
 2. In `shared/tools.md`: the tool's line on the board (Part 1) with the result and the date; its own section (`MARK_TOOLS_<NAME>`): what it is for, what not to use it for, read-only or writes, known traps.
-3. Fill the "quick decision" block in Part 2 with the tools you now have.
+3. Fill the "quick decision" block in Part 2 of `tools.md` with the tools you now have.
 4. A tool that failed goes to Part 6 with the error, and the error to `troubleshooting.md`.
 5. A line in the log at the end of `tools.md`.
 

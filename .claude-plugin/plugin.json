@@ -1,7 +1,7 @@
 {
   "name": "agent-harness-kit",
-  "version": "2.0.0",
-  "description": "File-based memory for AI agents that work on the same project for months: agenda, numbered decisions, a shared error base, processes and a resume, kept on disk by five skills.",
+  "version": "2.1.0",
+  "description": "File-based memory for AI agents that work on the same project for months: agenda, numbered decisions, a shared error base, processes and a resume, kept on disk by five skills, starting from your first prompt.",
   "author": {
     "name": "TrustForge Solutions",
     "url": "https://t-forge.net"

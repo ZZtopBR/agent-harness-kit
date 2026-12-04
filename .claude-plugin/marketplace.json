@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "agent-harness-kit",
-      "description": "Five skills that set up and keep a project memory on disk: setup, boot, record, error, close.",
+      "description": "Five skills that start a project from your prompt and keep its memory on disk: kickstart, boot, record, error, close.",
       "source": "./",
       "category": "productivity"
     }

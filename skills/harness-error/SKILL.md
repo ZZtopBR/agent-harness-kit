@@ -1,6 +1,6 @@
 ---
 name: harness-error
-description: Use the shared error base so no error is solved twice, in any project. Use when anything fails (a test, a build, a command, a tool call, an API error, a wrong result) and after any mistake of your own. Creates the error base if there is none.
+description: 'Use the shared error base so no error is solved twice, in any project. Use when anything fails (test, build, command, tool, wrong result) and after any mistake of your own.'
 ---
 
 # harness-error

@@ -1,11 +1,11 @@
 ---
 name: harness-boot
-description: Start a working session from the project memory. Use when the owner says "Boot.", "resume", "where were we" or "pick up where we left off", at the start of any session on a project with a harness, and before redoing a request that may have been done already.
+description: 'Start a session from the project memory: instructions, agenda tail, resume, plan. Use on "Boot.", "resume", "where were we", and at the start of any session on a project.'
 ---
 
 # harness-boot
 
-You remember nothing. The files do. No access to the project folder? Ask the owner to connect it before anything else. No PROJECT_INSTRUCTIONS.md? There is no project yet: use harness-kickstart. Then read, in this order:
+You remember nothing. The files do. No access to the project folder? Ask the owner to connect it before anything else. No PROJECT_INSTRUCTIONS.md? There is no project yet: use harness-kickstart. In Claude chat without a connected folder, the files are in the project's knowledge: read them there. Then read, in this order:
 
 1. `<PROJ>\PROJECT_INSTRUCTIONS.md`, whole.
 2. Pending entries: blocks marked `NOT SAVED` (pasted by the owner or listed in resume.md). Write them to their files first, with harness-record.

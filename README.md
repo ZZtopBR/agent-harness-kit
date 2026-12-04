@@ -1,57 +1,55 @@
-# agent-harness-kit
+<p align="center">
+  <img src="assets/banner.png" alt="agent-harness-kit: your AI agent forgets everything between sessions; this gives it a memory on disk" width="100%">
+</p>
 
-**A file-based memory for AI agents that work on the same project for months.** Templates, rules and an `AGENTS.md` that any coding agent (Claude, Copilot, Cursor, Codex) can follow to set the system up and keep it.
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square&labelColor=161b22"></a>
+  <a href="#claude-code-and-similar-agents"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-ffcf4a?style=flat-square&labelColor=161b22"></a>
+  <a href="#claude-chat"><img alt="Claude chat skills" src="https://img.shields.io/badge/Claude%20chat-skills-ffcf4a?style=flat-square&labelColor=161b22"></a>
+  <a href="AGENTS.md"><img alt="AGENTS.md for Cursor, Copilot, Codex" src="https://img.shields.io/badge/AGENTS.md-Cursor%20%C2%B7%20Copilot%20%C2%B7%20Codex-c6ff3d?style=flat-square&labelColor=161b22"></a>
+  <img alt="Plain Markdown, no dependencies" src="https://img.shields.io/badge/dependencies-none-8b949e?style=flat-square&labelColor=161b22">
+</p>
 
-An AI agent forgets everything between sessions. Without a system around it, every session starts from zero and repeats old mistakes. This kit is that system, extracted from real use: it has carried one-person, human + AI projects across hundreds of sessions, with 587 live decisions in its largest project and one error base of 462 entries shared by all of them, the agent's own mistakes among them. It was applied beyond code: operations, contracts, finance and content.
+**Your AI agent forgets everything between sessions. This kit gives it a memory on disk:** one prompt starts the project, and every file creates the next. The agent works as it always does; the kit tells it where each piece of the output goes.
 
-## The idea
+Extracted from months of human + AI work, applied beyond code (operations, contracts, finance, content). Measured in that use, December 2026: **587** live decisions in one project, **462** errors with cause and fix in one base shared by every project, **2,106** file paths in one index.
 
-Everything starts with your prompt: *"I want to make a webpage for my shop."* The structure and the files come with the kit. The agent works as it always does; the kit tells it where each piece of the output goes, and each file, once filled, creates the next.
+## Install
 
-```mermaid
-flowchart TB
-    P[Your prompt] --> K[Kickstart: proposes the project, its instructions and the first plan]
-    K --> I[PROJECT_INSTRUCTIONS<br/>loaded every session: Part 1 the system, Part 2 this project]
-    K --> PL[plan, in blocks]
-    S[What you say] -- a rule, a choice, a correction --> D[decisions]
-    W[What the agent does] --> A[agenda: live log, your words verbatim]
-    W -- a task with steps --> PR[processes]
-    W -- an error --> TS[troubleshooting]
-    W -- a file --> X[index]
-    C[Close] --> R[resume] --> B[Next boot: next block]
-```
-
-The always-loaded instructions stay short; every other file says when it must be read, and the files are the system of record.
-
-## What is inside
-
-The memory lives on disk, in two levels: one `shared/` folder for every project, and one folder per project.
+### Claude Code (and similar agents)
 
 ```
-<ROOT>/
-  shared/      index, troubleshooting, processes, tools, accomplishments, decisions (how the owner works), backups/
-  <project>/   PROJECT_INSTRUCTIONS, agenda, decisions, resume, plans/, backups/
-  <app>/       code only
+/plugin marketplace add ZZtopBR/agent-harness-kit
+/plugin install agent-harness-kit@agent-harness-kit
 ```
 
-| File | What it holds | When the agent reads it |
-|---|---|---|
-| [`AGENTS.md`](AGENTS.md) | How to set up and keep the harness, for any agent | First, always |
-| [`skills/`](skills/) | Five Claude Code skills: harness-kickstart, harness-boot, harness-record, harness-error, harness-close | They trigger by themselves |
-| [`templates/project/PROJECT_INSTRUCTIONS.md`](templates/project/PROJECT_INSTRUCTIONS.md) | Instructions in two halves: Part 1, the system (copied, the same in every project); Part 2, this project (written from the owner's first prompt) | Every session |
-| [`templates/project/POINTER.md`](templates/project/POINTER.md) | A short block that kickstart adds to `CLAUDE.md` and `AGENTS.md` in the code folder, so every new session finds the harness | Loaded by the tool itself |
-| [`templates/project/agenda.md`](templates/project/agenda.md) | Live log; the owner's words verbatim | Tail at boot; written all the time |
-| [`templates/project/decisions.md`](templates/project/decisions.md) | Numbered rules with their origin; next-number table | Before any rule-bound task |
-| [`templates/project/resume.md`](templates/project/resume.md) | Where we stopped, pending items (ran, read or assumed), what to read first | At boot; rewritten at close |
-| [`templates/shared/troubleshooting.md`](templates/shared/troubleshooting.md) | Errors of every project: symptom, cause, fix, prevention; rules for several projects writing in one file | Before solving any error |
-| [`templates/shared/processes.md`](templates/shared/processes.md) | Step-by-step for recurring tasks, by number | Before the task |
-| [`templates/shared/index.md`](templates/shared/index.md) | Where every file is, full paths, one section per project | Before looking for a file |
-| [`templates/shared/tools.md`](templates/shared/tools.md) | Tools and servers: board, use, limits, traps, forbidden | Before the first use of a tool |
-| [`templates/shared/accomplishments.md`](templates/shared/accomplishments.md) | What was produced and measured; CV base | When something is worth a CV line |
-| [`templates/shared/decisions.md`](templates/shared/decisions.md) | How the owner works, in every project: numbered rules with their origin | Before any rule-bound task |
-| [`docs/rules.md`](docs/rules.md) | The 13 rules that make it work, and why | Once, and when in doubt |
-| [`docs/tools-setup.md`](docs/tools-setup.md) | The minimum tools; how to add and test an MCP server | When setting up |
-| [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
+Always-on cost: about 355 tokens per session (`claude plugin details`). Then say what you want to build. From the second session on, start with: *"Boot."*
+
+**Cursor, Copilot, Codex:** put this repository anywhere on disk and tell the agent: *"Read AGENTS.md in `<that folder>`. I want to make…"* The kickstart copies `AGENTS.md` into your shared folder, so later sessions find it there.
+
+### Claude chat
+
+claude.ai or Claude Desktop, no terminal:
+
+1. Settings → Capabilities: turn on **"Code execution and file creation"**.
+2. Download the five ZIPs in [`chat/`](chat/).
+3. Customize → Skills → "+" → Create skill → **Upload a skill**, one ZIP at a time.
+4. In any chat: *"I want to make a webpage for my shop."*
+
+With a connected folder (Claude Desktop), the files live on disk. On the web, the agent hands them over as downloads for your project's knowledge. Details: [`docs/claude-chat.md`](docs/claude-chat.md).
+
+## How it works
+
+<p align="center">
+  <img src="assets/cascade.png" alt="The cascade: your prompt, kickstart, PROJECT_INSTRUCTIONS and the plan; while working the agent files what you say into decisions, what it does into the agenda and processes, errors into troubleshooting and new files into the index; at close it writes resume.md and the next Boot picks up the next block" width="100%">
+</p>
+
+1. **You ask.** *"I want to make a webpage for my shop."* In any chat.
+2. **Kickstart proposes** the project, its instructions and the first plan. You approve; it creates the files. The structure comes with the kit: nobody asks you about folders.
+3. **It works and files everything.** A rule, a choice or a correction goes to `decisions`. What it does goes to the `agenda`, your words verbatim. A task with steps becomes a process. An error goes to `troubleshooting`, shared by all your projects. A new file goes to the `index`.
+4. **Close, then Boot.** `resume.md` says where to pick up. The next session reads the files, not the old chat.
+
+The instructions come in two halves. **Part 1, the system**, is the same in every project and is copied, never rewritten. **Part 2, this project**, is written from your first prompt. They stay short; every other file says when it must be read.
 
 ## What each file saves you
 
@@ -60,34 +58,52 @@ Measured in real use, December 2026, in one owner's projects.
 | File | Level | Without it | With it |
 |---|---|---|---|
 | `index` | shared | The agent searches the disk every time, and may open a copy or a backup | 2,106 paths in one file. A disk search for one decisions file returned 131 files (copies and backups); the index names the live one |
-| `decisions` | project | The agent stops to ask the owner, or guesses | 587 live decisions in one project; the owner reports 30-minute prompts that run without stepping in |
+| `decisions` | project and shared | The agent stops to ask the owner, or guesses | 587 live decisions in one project; the owner reports 30-minute prompts that run without stepping in |
 | `agenda` | project | The session ends with the chat; the tool's automatic summary keeps only part | 2,538 lines in one project; work picked up after an automatic summary without asking the owner again |
 | `troubleshooting` | shared | Each project solves the same error again | 462 entries, one file for every project; an error in one project was already solved in another project's entry |
 | `PROJECT_INSTRUCTIONS` | project | Every session starts from zero | About 2,800 tokens (the empty template) at the start of each session, paid back in the searches and guesses above |
 
 Why not the tool's own memory? Claude Code's auto memory loads the first 200 lines or 25 KB of its index at session start, and it is kept per project and per machine ([docs](https://code.claude.com/docs/en/memory)). It does not reach other projects or other tools, so an error solved in one project stays there. The kit's shared files do.
 
-## Use it
+## What is inside
 
-**Claude Code** (the five skills install as a plugin):
+The memory lives on disk, in two levels: one `shared/` folder for every project, and one folder per project.
+
 ```
-/plugin marketplace add ZZtopBR/agent-harness-kit
-/plugin install agent-harness-kit@agent-harness-kit
+<ROOT>/
+  shared/      index, troubleshooting, processes, tools, accomplishments, decisions (how you work), backups/
+  <project>/   PROJECT_INSTRUCTIONS, agenda, decisions, resume, plans/, backups/
+  <app>/       code only
 ```
-Always-on cost: about 458 tokens per session, as projected by `claude plugin details`.
 
-Then, in any chat, say what you want to build. The kickstart proposes the project; once you approve, it creates the files. From then on, start every session with: *"Boot."*
-
-**Any other agent** (Copilot, Cursor, Codex): put this repository anywhere on disk and tell the agent: *"Read AGENTS.md in `<that folder>`. I want to make…"* Kickstart copies `AGENTS.md` into `<ROOT>/shared/`, so later sessions find it there.
-
-No dependencies: plain Markdown that any agent can read and edit. The bell script is optional.
+| File | What it holds | When the agent reads it |
+|---|---|---|
+| [`skills/`](skills/) | Five skills: harness-kickstart, harness-boot, harness-record, harness-error, harness-close | They trigger by themselves |
+| [`chat/`](chat/) | The same five skills as ZIPs for Claude chat | Uploaded once |
+| [`AGENTS.md`](AGENTS.md) | The same, for agents without skills | First, always |
+| [`templates/project/PROJECT_INSTRUCTIONS.md`](templates/project/PROJECT_INSTRUCTIONS.md) | Instructions in two halves: Part 1, the system (copied, the same in every project); Part 2, this project (written from your first prompt) | Every session |
+| [`templates/project/POINTER.md`](templates/project/POINTER.md) | A short block that kickstart adds to `CLAUDE.md` and `AGENTS.md` in the code folder, so every new session finds the memory | Loaded by the tool itself |
+| [`templates/project/agenda.md`](templates/project/agenda.md) | Live log; your words verbatim | Tail at boot; written all the time |
+| [`templates/project/decisions.md`](templates/project/decisions.md) | This project's rules, numbered, with their origin | Before any rule-bound task |
+| [`templates/project/resume.md`](templates/project/resume.md) | Where we stopped, pending items (ran, read or assumed), what to read first | At boot; rewritten at close |
+| [`templates/project/plans/`](templates/project/plans/) | Work in progress, by block | At boot, the last block |
+| [`templates/shared/decisions.md`](templates/shared/decisions.md) | How you work, in every project | Before any rule-bound task |
+| [`templates/shared/troubleshooting.md`](templates/shared/troubleshooting.md) | Errors of every project: symptom, cause, fix, prevention | Before solving any error |
+| [`templates/shared/processes.md`](templates/shared/processes.md) | Step by step for recurring tasks, by number | Before the task |
+| [`templates/shared/index.md`](templates/shared/index.md) | Where every file is, full paths, one section per project | Before looking for a file |
+| [`templates/shared/tools.md`](templates/shared/tools.md) | Tools and servers: use, limits, traps, forbidden | Before the first use of a tool |
+| [`templates/shared/accomplishments.md`](templates/shared/accomplishments.md) | What was produced and measured; CV base | When something is worth a CV line |
+| [`docs/rules.md`](docs/rules.md) | The 13 rules that make it work, and why | Once, and when in doubt |
+| [`docs/claude-chat.md`](docs/claude-chat.md) | Claude chat: install, where the files live | When installing in the chat |
+| [`docs/tools-setup.md`](docs/tools-setup.md) | The minimum tools; how to add and test an MCP server | When setting up |
+| [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
 
 ## Why it works
 
-- **Progressive disclosure.** The always-loaded layer stays short; detail lives in files the agent opens only when a trigger says so.
+- **Progressive disclosure.** The always-loaded instructions stay short; detail lives in files the agent opens only when a trigger says so.
 - **One home per fact.** Decisions, errors and procedures each have one file; everything else cites them by number or marker.
 - **Edits that cannot destroy history.** Anchored edits, append-only logs and backups before every change.
-- **The human decides.** The agent proposes and records; the owner's words, quoted verbatim, are the source of every rule.
+- **The human decides.** The agent proposes and records; your words, quoted verbatim, are the source of every rule.
 
 ## License
 

@@ -1,6 +1,6 @@
 ---
 name: harness-kickstart
-description: Turn the owner's first prompt ("I want to make a webpage for my shop", "help me build…") into a project with a memory that outlives the chat. Propose the project, its instructions and its first plan, then create the files. Use when a request is bigger than one session and there is no project yet (a free chat is fine), when the owner says "kickstart" or "set up the harness", or when harness-boot finds no harness.
+description: 'Turn the owner''s first prompt ("I want to make a webpage for...") into a project with memory on disk: propose it, then create its instructions, plan and files. Also on "kickstart".'
 ---
 
 # harness-kickstart
@@ -8,7 +8,7 @@ description: Turn the owner's first prompt ("I want to make a webpage for my sho
 Everything starts with the owner's prompt. The structure and the files come with the kit: never ask the owner about them. Work as you always do; the kit only says where each piece of the output goes.
 
 ## Where the kit is
-Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Otherwise: the folder where the owner put this repository. Below, `<KIT>` is that folder.
+Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Uploaded to Claude chat: this skill's own folder, which carries `templates/` and `AGENTS.md` beside this file. Otherwise: the folder where the owner put this repository. Below, `<KIT>` is that folder.
 
 ## 1. From the prompt to a proposal
 - Read the prompt. Clear enough to tell what is being built? Propose now. If not, clarify what you need the way you always would; do not assume.
@@ -21,7 +21,7 @@ Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Otherwise: the fold
 - **Part 2 (this project):** written from the prompt and the proposal. The prompt goes in verbatim. What you do not know stays a `<placeholder>`: a gap you fill from the work, not a question.
 - Tell the owner how it works where they are:
   - Claude Code, or Claude Desktop with a folder: the files go on disk (step 3); the pointer block makes every new session find them.
-  - A chat project (a Claude.ai project or similar): the instructions go in the project's instructions field. The files need a folder the agent can write to; until there is one, entries go out as `NOT SAVED` blocks (harness-record).
+  - Claude chat: the instructions go in the project's instructions field. With a connected folder (Claude Desktop), the files go on disk. Without one, the chat's sandbox does not keep files: create them and hand them over as downloads; the owner keeps them in a folder and adds them to the project's knowledge. At each close, hand over the files that changed (harness-close). Say this plainly; never call a sandbox file "saved".
   - Copilot, Cursor, Codex: the files on disk, and the pointer in `AGENTS.md`.
 
 ## 3. Create the files (after the OK)

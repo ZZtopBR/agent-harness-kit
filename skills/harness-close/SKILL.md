@@ -1,6 +1,6 @@
 ---
 name: harness-close
-description: Close a working session so the next one starts where this one stopped. Use when the owner says "close", "wrap up", "we're done" or "stop for today", before a long break, and before the context is compacted.
+description: 'Close a session so the next one starts where this one stopped: agenda, decisions, plan, index, resume. Use on "close", "wrap up", "done for today", or before a long break.'
 ---
 
 # harness-close
@@ -19,6 +19,8 @@ The next session knows only what you leave on disk. Close before you are asked.
 
 ## Write resume.md
 The only file rewritten whole; the history stays in the agenda. Use the template: where we stopped; pending, each marked ran | read | assumed; not saved; read first next time (full path and marker). No secrets, no personal data. Show it in the chat.
+
+In Claude chat without a connected folder: hand over every file that changed this session (agenda, decisions, plan, resume) as downloads, and remind the owner to replace them in the folder and in the project's knowledge.
 
 ## Wrong / right (real case)
 Wrong: the session ended with its last job unlogged: the agenda stopped at 19:54, the job started at 19:57. The next session did the job again.

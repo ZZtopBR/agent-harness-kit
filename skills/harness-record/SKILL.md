@@ -1,6 +1,6 @@
 ---
 name: harness-record
-description: Write what happens into the project memory as it happens: the owner's words verbatim, numbered decisions, procedures, files. Use while working on a project with a harness, when the owner sets a rule ("from now on", "always", "never"), says "note this" or "log it", and when a file is created, moved or retired.
+description: 'Write what happens into the project memory as it happens: the owner''s words, decisions, processes, files. Use while working, when the owner sets a rule, and when a file is born.'
 ---
 
 # harness-record
