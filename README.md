@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="agent-harness-kit: your AI agent forgets everything between sessions; this gives it a memory on disk" width="100%">
+  <img src="assets/banner.png" alt="agent-harness-kit: the right way to start a project with Claude" width="100%">
 </p>
 
 <p align="center">
@@ -10,9 +10,9 @@
   <img alt="Plain Markdown, no dependencies" src="https://img.shields.io/badge/dependencies-none-8b949e?style=flat-square&labelColor=161b22">
 </p>
 
-**Your AI agent forgets everything between sessions. This kit gives it a memory on disk:** one prompt starts the project, and every file creates the next. The agent works as it always does; the kit tells it where each piece of the output goes.
+**The right way to start a project with Claude.** One prompt sets it up. From then on, every session remembers what was decided, what broke and where everything is, and picks up exactly where the last one stopped.
 
-Extracted from months of human + AI work, applied beyond code (operations, contracts, finance, content). Measured in that use, December 2026: **587** live decisions in one project, **462** errors with cause and fix in one base shared by every project, **2,106** file paths in one index.
+Proven in months of real work: **587** decisions kept, **462** errors on record, **2,106** files indexed. Applied beyond code too: operations, contracts, finance, content.
 
 ## Install
 
