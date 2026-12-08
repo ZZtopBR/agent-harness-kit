@@ -106,3 +106,12 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 ## License
 
 MIT. Built by [TrustForge Solutions](https://t-forge.net).
+
+## Follow TrustForge
+
+- Site: https://t-forge.net
+- Instagram: https://www.instagram.com/trustforge.solutions/
+- TikTok: https://www.tiktok.com/@trustforge.solutions
+- X: https://x.com/trustforgesol
+- Facebook: https://www.facebook.com/people/TrustForge-Solutions/61596920144091/
+- LinkedIn: https://www.linkedin.com/in/luciano-valiera-de-vasconcellos-11b82744/
