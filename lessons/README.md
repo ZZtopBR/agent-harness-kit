@@ -2,8 +2,6 @@
 
 Short lessons on using AI as the backbone of real work. Each one teaches one habit and gives you a template to copy.
 
-DRAFT - not published yet.
-
 1. [The AI forgets. Files remember.](01-files-not-memory.md)
 2. [Let the AI check the AI's work before you do](02-ai-checks-ai.md)
 3. [Make the AI read the design file, not a screenshot of it](03-ai-reads-the-design.md)
@@ -15,3 +13,4 @@ DRAFT - not published yet.
 9. [The AI listens to hours of video for you](09-ai-listens-for-you.md)
 10. [Numbered decisions: the AI stops asking](10-numbered-decisions.md)
 11. [Project instructions: what they buy you and what they cost](11-project-instructions.md)
+12. [The same mistake, never twice](12-same-mistake-never-twice.md)
