@@ -27,4 +27,4 @@ Template file: [`templates/project/decisions.md`](../templates/project/decisions
 
 ---
 Part of [agent-harness-kit](https://github.com/ZZtopBR/agent-harness-kit) (MIT). Built at TrustForge Solutions: https://t-forge.net
-Video for this lesson: _link goes here when the video is published_
+Video for this lesson: https://x.com/trustforgesol/status/2130981993923948828
