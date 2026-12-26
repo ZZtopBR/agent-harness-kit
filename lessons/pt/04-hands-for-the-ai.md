@@ -4,7 +4,7 @@
 
 **A IA escreve o texto. Você copia, cola, sobe e clica. Você virou as mãos dela.**
 
-![Um botão espera embaixo de um vidro: a prévia acende um código, uma ordem é encaixada, o vidro sobe e só então a mão do robô aperta.](../../assets/lessons/04.webp)
+![Um botão espera embaixo de um vidro: a prévia acende um código, uma ordem é encaixada, o vidro sobe e só então a mão do robô aperta.](../../assets/lessons/pt/04.webp)
 
 ## O que você aprende
 Como deixar a IA operar um aplicativo de verdade por meio de ferramentas (um servidor MCP) sem que ela aja por conta própria.

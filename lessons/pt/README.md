@@ -54,7 +54,7 @@ A IA pergunta hoje o que você já respondeu na semana passada.
 <details>
 <summary><b>11. Instruções do projeto: o que você ganha e o que elas custam</b></summary>
 
-[![Instruções do projeto: o que você ganha e o que elas custam](../../assets/lessons/11.jpg)](11-project-instructions.md)
+[![Instruções do projeto: o que você ganha e o que elas custam](../../assets/lessons/pt/11.jpg)](11-project-instructions.md)
 
 Você colou tudo nas instruções. Agora cada conversa custa mais, e a IA ainda esquece a regra que importa.
 
@@ -73,7 +73,7 @@ Você colou tudo nas instruções. Agora cada conversa custa mais, e a IA ainda 
 <details>
 <summary><b>12. O mesmo erro, nunca duas vezes</b></summary>
 
-[![O mesmo erro, nunca duas vezes](../../assets/lessons/12.jpg)](12-same-mistake-never-twice.md)
+[![O mesmo erro, nunca duas vezes](../../assets/lessons/pt/12.jpg)](12-same-mistake-never-twice.md)
 
 O erro que você resolveu no mês passado voltou, e ninguém lembra como foi consertado.
 
@@ -99,7 +99,7 @@ O erro que você resolveu no mês passado voltou, e ninguém lembra como foi con
 <details>
 <summary><b>2. Deixe a IA conferir o trabalho da IA antes de você</b></summary>
 
-[![Deixe a IA conferir o trabalho da IA antes de você](../../assets/lessons/02.jpg)](02-ai-checks-ai.md)
+[![Deixe a IA conferir o trabalho da IA antes de você](../../assets/lessons/pt/02.jpg)](02-ai-checks-ai.md)
 
 A IA diz que está pronto. Você abre a tela e o botão não faz nada.
 
@@ -137,7 +137,7 @@ A IA diz que está pronto. Você abre a tela e o botão não faz nada.
 <details>
 <summary><b>8. A IA confere o que foi entregue de verdade</b></summary>
 
-[![A IA confere o que foi entregue de verdade](../../assets/lessons/08.jpg)](08-ai-audits-the-delivery.md)
+[![A IA confere o que foi entregue de verdade](../../assets/lessons/pt/08.jpg)](08-ai-audits-the-delivery.md)
 
 O documento diz uma coisa. O servidor roda outra. Ninguém percebeu.
 
@@ -164,7 +164,7 @@ O documento diz uma coisa. O servidor roda outra. Ninguém percebeu.
 <details>
 <summary><b>3. Faça a IA ler o arquivo do design, e não uma foto dele</b></summary>
 
-[![Faça a IA ler o arquivo do design, e não uma foto dele](../../assets/lessons/03.jpg)](03-ai-reads-the-design.md)
+[![Faça a IA ler o arquivo do design, e não uma foto dele](../../assets/lessons/pt/03.jpg)](03-ai-reads-the-design.md)
 
 Você manda uma foto da tela. A IA monta o que ela acha que viu.
 
@@ -183,7 +183,7 @@ Você manda uma foto da tela. A IA monta o que ela acha que viu.
 <details>
 <summary><b>6. A IA que não inventa</b></summary>
 
-[![A IA que não inventa](../../assets/lessons/06.jpg)](06-ai-that-does-not-invent.md)
+[![A IA que não inventa](../../assets/lessons/pt/06.jpg)](06-ai-that-does-not-invent.md)
 
 A IA preencheu o formulário por você. Uma das datas nunca existiu.
 
@@ -208,7 +208,7 @@ A IA preencheu o formulário por você. Uma das datas nunca existiu.
 <details>
 <summary><b>4. Dê mãos à IA: ferramentas com prévia e com ordem</b></summary>
 
-[![Dê mãos à IA: ferramentas com prévia e com ordem](../../assets/lessons/04.jpg)](04-hands-for-the-ai.md)
+[![Dê mãos à IA: ferramentas com prévia e com ordem](../../assets/lessons/pt/04.jpg)](04-hands-for-the-ai.md)
 
 A IA escreve o texto. Você copia, cola, sobe e clica. Você virou as mãos dela.
 

@@ -4,7 +4,7 @@
 
 **Você colou tudo nas instruções. Agora cada conversa custa mais, e a IA ainda esquece a regra que importa.**
 
-![Uma balança: um cartão fino com regras e um mapa equilibra o custo; quando documentos se empilham nele, a balança desce e o medidor de tokens enche.](../../assets/lessons/11.webp)
+![Uma balança: um cartão fino com regras e um mapa equilibra o custo; quando documentos se empilham nele, a balança desce e o medidor de tokens enche.](../../assets/lessons/pt/11.webp)
 
 ## O que você aprende
 O que pôr nas instruções de um Projeto do Claude, o que deixar de fora e quanto isso custa.

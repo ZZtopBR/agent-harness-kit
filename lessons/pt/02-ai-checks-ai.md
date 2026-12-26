@@ -4,7 +4,7 @@
 
 **A IA diz que está pronto. Você abre a tela e o botão não faz nada.**
 
-![Telas passam numa esteira embaixo de um leitor: as boas ganham um visto, a quebrada é tirada da linha e mandada de volta.](../../assets/lessons/02.webp)
+![Telas passam numa esteira embaixo de um leitor: as boas ganham um visto, a quebrada é tirada da linha e mandada de volta.](../../assets/lessons/pt/02.webp)
 
 ## O que você aprende
 Um ciclo de conferência em que a IA abre e confere cada tela que montou antes de uma pessoa olhar.

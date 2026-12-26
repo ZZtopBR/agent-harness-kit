@@ -4,7 +4,7 @@
 
 **O erro que você resolveu no mês passado voltou, e ninguém lembra como foi consertado.**
 
-![Três passos de um processo abrem um espaço, e um passo novo se encaixa entre eles, marcado com o número do erro que o criou: conferir o tamanho, TS-14.](../../assets/lessons/12.webp)
+![Três passos de um processo abrem um espaço, e um passo novo se encaixa entre eles, marcado com o número do erro que o criou: conferir o tamanho, TS-14.](../../assets/lessons/pt/12.webp)
 
 ## O que você aprende
 Como fazer a própria IA anotar cada erro, ler essa anotação antes de consertar qualquer coisa e transformar cada conserto num passo do processo, para o erro parar de voltar.

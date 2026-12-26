@@ -4,7 +4,7 @@
 
 **Você manda uma foto da tela. A IA monta o que ela acha que viu.**
 
-![Um feixe de luz varre seis telas escuras e transforma cada uma em contornos com nome; o contador mostra 3 no documento e 6 no design.](../../assets/lessons/03.webp)
+![Um feixe de luz varre seis telas escuras e transforma cada uma em contornos com nome; o contador mostra 3 no documento e 6 no design.](../../assets/lessons/pt/03.webp)
 
 ## O que você aprende
 Como fazer a IA ler um arquivo de design como dados (telas, nomes, componentes) e avisar onde ele está diferente do que foi pedido.

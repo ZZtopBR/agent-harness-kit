@@ -4,7 +4,7 @@
 
 **A IA preencheu o formulário por você. Uma das datas nunca existiu.**
 
-![Fatos voam de um painel com etiquetas para os campos de um formulário; o campo sem fato vira um ponto de interrogação que chega até uma pessoa.](../../assets/lessons/06.webp)
+![Fatos voam de um painel com etiquetas para os campos de um formulário; o campo sem fato vira um ponto de interrogação que chega até uma pessoa.](../../assets/lessons/pt/06.webp)
 
 ## O que você aprende
 Como impedir que a IA preencha buraco com fato inventado quando escreve em seu nome.

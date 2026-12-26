@@ -4,7 +4,7 @@
 
 **O documento diz uma coisa. O servidor roda outra. Ninguém percebeu.**
 
-![O contorno do que foi prometido desliza por cima do que foi construído, e seis blocos acendem onde os dois não combinam.](../../assets/lessons/08.webp)
+![O contorno do que foi prometido desliza por cima do que foi construído, e seis blocos acendem onde os dois não combinam.](../../assets/lessons/pt/08.webp)
 
 **[Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2130407031156707659)**
 
