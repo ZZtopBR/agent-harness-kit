@@ -1,4 +1,4 @@
-[← 3. Reading the design](03-ai-reads-the-design.md) · [All lessons](README.md) · [5. Code that arrives tested →](05-ai-writes-and-tests.md)
+[← 3. Reading the design](03-ai-reads-the-design.md) · [All lessons](README.md) · [5. Code that arrives tested →](05-ai-writes-and-tests.md) · [Português](pt/04-hands-for-the-ai.md)
 
 # Lesson 4: Give the AI hands: tools with a preview and an order
 

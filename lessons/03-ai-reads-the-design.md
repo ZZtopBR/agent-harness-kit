@@ -1,4 +1,4 @@
-[← 2. The AI checks the AI](02-ai-checks-ai.md) · [All lessons](README.md) · [4. Hands, with an order →](04-hands-for-the-ai.md)
+[← 2. The AI checks the AI](02-ai-checks-ai.md) · [All lessons](README.md) · [4. Hands, with an order →](04-hands-for-the-ai.md) · [Português](pt/03-ai-reads-the-design.md)
 
 # Lesson 3: Make the AI read the design file, not a screenshot of it
 

@@ -13,7 +13,7 @@
 
 Proven in months of real work: **587** decisions kept, **462** errors on record, **2,106** files indexed. Applied beyond code too: operations, contracts, finance, content.
 
-**New to this? Start with the [12 lessons](lessons/README.md):** each one starts from a problem, shows it solved in a 3D scene, goes step by step and gives you the line to paste.
+**New to this? Start with the [12 lessons](lessons/README.md):** each one starts from a problem, shows it solved in a 3D scene, goes step by step and gives you the line to paste. Em português: [as 12 lições](lessons/pt/README.md).
 
 ## Install
 

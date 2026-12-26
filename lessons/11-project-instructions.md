@@ -1,4 +1,4 @@
-[← 10. Numbered decisions](10-numbered-decisions.md) · [All lessons](README.md) · [12. The same mistake →](12-same-mistake-never-twice.md)
+[← 10. Numbered decisions](10-numbered-decisions.md) · [All lessons](README.md) · [12. The same mistake →](12-same-mistake-never-twice.md) · [Português](pt/11-project-instructions.md)
 
 # Lesson 11: Project instructions: what they buy you and what they cost
 

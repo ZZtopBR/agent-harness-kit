@@ -1,4 +1,4 @@
-[← 1. Files that remember](01-files-not-memory.md) · [All lessons](README.md) · [3. Reading the design →](03-ai-reads-the-design.md)
+[← 1. Files that remember](01-files-not-memory.md) · [All lessons](README.md) · [3. Reading the design →](03-ai-reads-the-design.md) · [Português](pt/02-ai-checks-ai.md)
 
 # Lesson 2: Let the AI check the AI's work before you do
 

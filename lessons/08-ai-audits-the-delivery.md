@@ -1,4 +1,4 @@
-[← 7. The inbox](07-ai-does-the-boring-part.md) · [All lessons](README.md) · [9. Hours of video →](09-ai-listens-for-you.md)
+[← 7. The inbox](07-ai-does-the-boring-part.md) · [All lessons](README.md) · [9. Hours of video →](09-ai-listens-for-you.md) · [Português](pt/08-ai-audits-the-delivery.md)
 
 # Lesson 8: The AI audits what was really delivered
 

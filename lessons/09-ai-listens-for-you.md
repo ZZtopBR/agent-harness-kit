@@ -1,4 +1,4 @@
-[← 8. The audit](08-ai-audits-the-delivery.md) · [All lessons](README.md) · [10. Numbered decisions →](10-numbered-decisions.md)
+[← 8. The audit](08-ai-audits-the-delivery.md) · [All lessons](README.md) · [10. Numbered decisions →](10-numbered-decisions.md) · [Português](pt/09-ai-listens-for-you.md)
 
 # Lesson 9: The AI listens to hours of video for you
 

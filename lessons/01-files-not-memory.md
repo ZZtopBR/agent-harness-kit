@@ -1,4 +1,4 @@
-[All lessons](README.md) · [2. The AI checks the AI →](02-ai-checks-ai.md)
+[All lessons](README.md) · [2. The AI checks the AI →](02-ai-checks-ai.md) · [Português](pt/01-files-not-memory.md)
 
 # Lesson 1: The AI forgets. Files remember.
 

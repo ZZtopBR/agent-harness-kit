@@ -1,4 +1,4 @@
-[← 4. Hands, with an order](04-hands-for-the-ai.md) · [All lessons](README.md) · [6. No inventing →](06-ai-that-does-not-invent.md)
+[← 4. Hands, with an order](04-hands-for-the-ai.md) · [All lessons](README.md) · [6. No inventing →](06-ai-that-does-not-invent.md) · [Português](pt/05-ai-writes-and-tests.md)
 
 # Lesson 5: How the AI writes the code and runs the tests before it hands over
 

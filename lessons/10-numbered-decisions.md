@@ -1,4 +1,4 @@
-[← 9. Hours of video](09-ai-listens-for-you.md) · [All lessons](README.md) · [11. Project instructions →](11-project-instructions.md)
+[← 9. Hours of video](09-ai-listens-for-you.md) · [All lessons](README.md) · [11. Project instructions →](11-project-instructions.md) · [Português](pt/10-numbered-decisions.md)
 
 # Lesson 10: Numbered decisions: the AI stops asking
 

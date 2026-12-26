@@ -1,4 +1,4 @@
-[← 6. No inventing](06-ai-that-does-not-invent.md) · [All lessons](README.md) · [8. The audit →](08-ai-audits-the-delivery.md)
+[← 6. No inventing](06-ai-that-does-not-invent.md) · [All lessons](README.md) · [8. The audit →](08-ai-audits-the-delivery.md) · [Português](pt/07-ai-does-the-boring-part.md)
 
 # Lesson 7: Let the AI do the boring part: reading the inbox
 

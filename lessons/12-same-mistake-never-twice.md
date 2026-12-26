@@ -1,4 +1,4 @@
-[← 11. Project instructions](11-project-instructions.md) · [All lessons](README.md)
+[← 11. Project instructions](11-project-instructions.md) · [All lessons](README.md) · [Português](pt/12-same-mistake-never-twice.md)
 
 # Lesson 12: The same mistake, never twice
 

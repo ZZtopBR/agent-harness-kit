@@ -1,4 +1,4 @@
-[← 5. Code that arrives tested](05-ai-writes-and-tests.md) · [All lessons](README.md) · [7. The inbox →](07-ai-does-the-boring-part.md)
+[← 5. Code that arrives tested](05-ai-writes-and-tests.md) · [All lessons](README.md) · [7. The inbox →](07-ai-does-the-boring-part.md) · [Português](pt/06-ai-that-does-not-invent.md)
 
 # Lesson 6: The AI that does not invent
 

@@ -1,5 +1,7 @@
 # Lessons
 
+[Português](pt/README.md)
+
 Short lessons on using AI as the backbone of real work. Each one starts from a problem, shows it solved in a 3D scene, goes step by step and gives you a template and a line to paste.
 
 [![A chat bubble crumbles to dust while every line of it is already filed in five labelled drawers.](../assets/lessons/01.webp)](01-files-not-memory.md)
