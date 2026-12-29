@@ -84,7 +84,7 @@ The error you solved last month is back, and nobody remembers how it was fixed.
 5. Record its own process mistakes
 6. Put the order in the instructions
 
-**[Open lesson 12](12-same-mistake-never-twice.md)**
+**[Open lesson 12](12-same-mistake-never-twice.md)** · [Watch the video](https://x.com/trustforgesol/status/2137700754622238838)
 
 </details>
 </blockquote>

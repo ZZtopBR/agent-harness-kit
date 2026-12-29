@@ -6,6 +6,8 @@
 
 ![Três passos de um processo abrem um espaço, e um passo novo se encaixa entre eles, marcado com o número do erro que o criou: conferir o tamanho, TS-14.](../../assets/lessons/pt/12.webp)
 
+**[Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2137700754622238838)**
+
 ## O que você aprende
 Como fazer a própria IA anotar cada erro, ler essa anotação antes de consertar qualquer coisa e transformar cada conserto num passo do processo, para o erro parar de voltar.
 

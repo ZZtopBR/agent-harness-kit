@@ -6,6 +6,8 @@
 
 ![Three process steps open a gap and a new one locks in between them, marked with the number of the error that created it: check size, TS-14.](../assets/lessons/12.webp)
 
+**[Watch the video](https://x.com/trustforgesol/status/2137700754622238838)**
+
 ## What you learn
 How to make the agent record every error itself, read that record before it fixes anything, and turn each fix into a step of the process, so the error stops coming back.
 

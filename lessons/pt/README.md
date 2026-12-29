@@ -84,7 +84,7 @@ O erro que você resolveu no mês passado voltou, e ninguém lembra como foi con
 5. Anote também os erros de processo da IA
 6. Ponha a ordem nas instruções
 
-**[Abrir a lição 12](12-same-mistake-never-twice.md)**
+**[Abrir a lição 12](12-same-mistake-never-twice.md)** · [Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2137700754622238838)
 
 </details>
 </blockquote>
