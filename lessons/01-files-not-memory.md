@@ -14,6 +14,18 @@ How to stop re-explaining your project to an AI agent in every session: the agen
 ## Why it works
 A chat has no memory of the last one. A file does. In the project this kit came from, the files hold 587 live decisions, 462 solved errors and 2,106 file paths in one index.
 
+## The shortcut: the plugin, in Claude Code
+Do you use Claude Code? Then there is nothing to set up by hand. In the terminal, one line at a time:
+
+```bash
+claude plugin marketplace add ZZtopBR/agent-harness-kit
+claude plugin install agent-harness-kit
+```
+
+Then open Claude Code in your projects folder and say what you want to do. It creates the files from this lesson and starts keeping notes in them. At the end of the day, type "Close." The next day, "Boot."
+
+The plugin is free, open source (MIT license), with no sign-up. Claude Code comes from your own Claude plan. On another tool, or want to see what the plugin does? Follow the steps below.
+
 ## Step by step
 Click a step to open or close it.
 

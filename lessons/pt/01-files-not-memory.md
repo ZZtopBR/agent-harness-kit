@@ -14,6 +14,18 @@ Como parar de explicar o projeto de novo para a IA em toda conversa: ela guarda 
 ## Por que funciona
 A conversa não se lembra da anterior. O arquivo lembra. No projeto de onde este kit saiu, os arquivos guardam 587 decisões em vigor, 462 erros resolvidos e 2.106 caminhos de arquivo num índice só.
 
+## O atalho: o plugin, no Claude Code
+Usa o Claude Code? Então não precisa montar nada à mão. No terminal, uma linha de cada vez:
+
+```bash
+claude plugin marketplace add ZZtopBR/agent-harness-kit
+claude plugin install agent-harness-kit
+```
+
+Depois abra o Claude Code na sua pasta de projetos e diga o que você quer fazer. Ele cria os arquivos desta lição e passa a anotar neles. No fim do dia, escreva "Close." No dia seguinte, "Boot."
+
+O plugin é grátis, de código aberto (licença MIT) e sem cadastro. O Claude Code é o do seu plano do Claude. Usa outra ferramenta, ou quer entender o que o plugin faz? Siga o passo a passo.
+
 ## Passo a passo
 Clique num passo para abrir ou fechar.
 
