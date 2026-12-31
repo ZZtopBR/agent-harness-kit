@@ -121,7 +121,7 @@ Cause a small error twice, on two different days. The second time, the agent has
 Template files: [`templates/shared/troubleshooting.md`](../templates/shared/troubleshooting.md) and [`templates/shared/processes.md`](../templates/shared/processes.md). Skill: [`skills/harness-error`](../skills/harness-error/SKILL.md). Rule 9 of the kit: errors are an asset ([rules](../docs/rules.md)).
 
 ---
-[← 11. Project instructions](11-project-instructions.md) · [All lessons](README.md)
+[← 11. Project instructions](11-project-instructions.md) · [All lessons](README.md) · [13. Your idea →](13-your-idea-start-to-finish.md)
 
 Want this running in your company? Talk to TrustForge: https://t-forge.net/contact/
 

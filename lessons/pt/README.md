@@ -9,6 +9,33 @@ Lições curtas para usar a IA como espinha dorsal do trabalho de verdade. Cada 
 Clique num assunto para abrir e depois numa lição.
 
 <details open>
+<summary><b>Comece por aqui</b> · Da ideia ao projeto pronto, no chat do Claude. Sem programar.</summary>
+<br>
+
+<blockquote>
+<details>
+<summary><b>13. A sua ideia, do começo ao fim, no chat do Claude</b></summary>
+
+[![A sua ideia, do começo ao fim, no chat do Claude](../../assets/lessons/pt/13.jpg)](13-your-idea-start-to-finish.md)
+
+Você conta a ideia em uma frase. O Claude mostra o plano, espera o seu ok e vai guiando até ficar pronto.
+
+1. Ponha o plugin no Claude (uma vez só, cerca de 1 minuto)
+2. Conte a ideia em uma frase
+3. Leia o plano antes de dizer sim
+4. Diga ok e siga uma etapa de cada vez
+5. Dê os dados de verdade quando ele pedir
+6. Faça o teste do cliente
+7. Feche e continue amanhã
+
+**[Abrir a lição 13](13-your-idea-start-to-finish.md)**
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
 <summary><b>Memória e regras</b> · A IA começa toda conversa já sabendo.</summary>
 <br>
 
@@ -264,7 +291,7 @@ Três horas gravadas. O melhor minuto está lá dentro, e ninguém vai assistir 
 </details>
 
 <details>
-<summary><b>As 12, em ordem</b></summary>
+<summary><b>As 13, em ordem</b></summary>
 
 1. [A IA esquece. O arquivo lembra.](01-files-not-memory.md)
 2. [Deixe a IA conferir o trabalho da IA antes de você](02-ai-checks-ai.md)
@@ -278,6 +305,7 @@ Três horas gravadas. O melhor minuto está lá dentro, e ninguém vai assistir 
 10. [Decisões numeradas: a IA para de perguntar](10-numbered-decisions.md)
 11. [Instruções do projeto: o que você ganha e o que elas custam](11-project-instructions.md)
 12. [O mesmo erro, nunca duas vezes](12-same-mistake-never-twice.md)
+13. [A sua ideia, do começo ao fim, no chat do Claude](13-your-idea-start-to-finish.md)
 
 </details>
 

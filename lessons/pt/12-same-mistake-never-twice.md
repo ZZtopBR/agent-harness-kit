@@ -121,7 +121,7 @@ Provoque o mesmo erro pequeno em dois dias diferentes. Na segunda vez, a IA prec
 Arquivos dos modelos: [`lessons/pt/templates/shared/troubleshooting.md`](templates/shared/troubleshooting.md) e [`lessons/pt/templates/shared/processes.md`](templates/shared/processes.md). Habilidade do kit: [`skills/harness-error`](../../skills/harness-error/SKILL.md) (em inglês). Regra 9 do kit: erro é patrimônio ([regras](../../docs/rules.md), em inglês).
 
 ---
-[← 11. Instruções do projeto](11-project-instructions.md) · [Todas as lições](README.md)
+[← 11. Instruções do projeto](11-project-instructions.md) · [Todas as lições](README.md) · [13. A sua ideia →](13-your-idea-start-to-finish.md)
 
 Quer isso funcionando na sua empresa? Fale com a TrustForge: https://t-forge.net/pt/contact/
 

@@ -9,6 +9,33 @@ Short lessons on using AI as the backbone of real work. Each one starts from a p
 Click a subject to open it, then a lesson.
 
 <details open>
+<summary><b>Start here</b> · From an idea to the finished project, in Claude chat. No coding.</summary>
+<br>
+
+<blockquote>
+<details>
+<summary><b>13. Your idea, from start to finish, in Claude chat</b></summary>
+
+[![Your idea, from start to finish, in Claude chat](../assets/lessons/13.jpg)](13-your-idea-start-to-finish.md)
+
+You tell the idea in one sentence. Claude shows the plan, waits for your OK and guides you until it is done.
+
+1. Add the plugin to Claude (once, about 1 minute)
+2. Tell the idea in one sentence
+3. Read the plan before you say yes
+4. Say OK and take one step at a time
+5. Give the real data when it asks
+6. Test it as a customer
+7. Close, and go on tomorrow
+
+**[Open lesson 13](13-your-idea-start-to-finish.md)**
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
 <summary><b>Memory and rules</b> · The AI starts every chat already knowing.</summary>
 <br>
 
@@ -264,7 +291,7 @@ Three hours recorded. The best minute is in there, and nobody is going to watch 
 </details>
 
 <details>
-<summary><b>All 12, in order</b></summary>
+<summary><b>All 13, in order</b></summary>
 
 1. [The AI forgets. Files remember.](01-files-not-memory.md)
 2. [Let the AI check the AI's work before you do](02-ai-checks-ai.md)
@@ -278,6 +305,7 @@ Three hours recorded. The best minute is in there, and nobody is going to watch 
 10. [Numbered decisions: the AI stops asking](10-numbered-decisions.md)
 11. [Project instructions: what they buy you and what they cost](11-project-instructions.md)
 12. [The same mistake, never twice](12-same-mistake-never-twice.md)
+13. [Your idea, from start to finish, in Claude chat](13-your-idea-start-to-finish.md)
 
 </details>
 

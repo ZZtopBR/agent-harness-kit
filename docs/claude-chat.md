@@ -15,7 +15,7 @@ Download the five ZIPs from [`chat/`](../chat/): `harness-kickstart.zip`, `harne
 
 ## Start a project
 
-1. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders by WhatsApp."* If Claude starts building without showing a plan, begin with the word *"Kickstart."*
+1. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders on WhatsApp."* If Claude starts building without showing a plan, begin with the word *"Kickstart."*
 2. The kickstart proposes the project: what it delivers, the first plan in blocks, and what the instructions cost in tokens. You approve or correct.
 3. It builds one block at a time: shows what is ready, says what is next, and waits for your OK.
 4. For the memory, it writes `PROJECT_INSTRUCTIONS.md` in two halves. Create a **Project** in Claude and paste them into the project's instructions.

@@ -13,7 +13,7 @@
 
 Proven in months of real work: **587** decisions kept, **462** errors on record, **2,106** files indexed. Applied beyond code too: operations, contracts, finance, content.
 
-**New to this? Start with the [12 lessons](lessons/README.md):** each one starts from a problem, shows it solved in a 3D scene, goes step by step and gives you the line to paste. Em português: [as 12 lições](lessons/pt/README.md).
+**New to this? Start with the [13 lessons](lessons/README.md):** each one starts from a problem, shows it solved in a 3D scene, goes step by step and gives you the line to paste. Em português: [as 13 lições](lessons/pt/README.md).
 
 ## Install
 
@@ -34,7 +34,7 @@ claude.ai or Claude Desktop, no terminal:
 
 1. In the left sidebar: **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, and paste `ZZtopBR/agent-harness-kit`.
 2. In **Discover**, find `agent-harness-kit` and click **Add**. The five skills come in at once.
-3. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders by WhatsApp."* Claude answers with the plan, waits for your OK and guides you step by step.
+3. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders on WhatsApp."* Claude answers with the plan, waits for your OK and guides you step by step.
 
 If it starts building without showing a plan, begin with the word *"Kickstart."*
 
