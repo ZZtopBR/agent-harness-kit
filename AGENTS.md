@@ -18,7 +18,7 @@ You are an AI agent working on long-running projects. You forget everything betw
 
 ## If there is no project yet: kickstart
 Everything starts with the owner's prompt ("I want to make a webpage for…"). The structure and the files come with this kit: never ask the owner about them.
-1. From the prompt, propose the project in the chat: name, what it delivers, the first plan in blocks, where it will live, and the cost: about (characters ÷ 4) tokens at the start of every session, in exchange for no disk searches and no guessing what was decided. Create nothing before the owner's OK.
+1. From the prompt, propose the project in the chat: name, what it delivers, the first plan in blocks, where it will live, and the cost: about (characters ÷ 4) tokens at the start of every session, in exchange for no disk searches and no guessing what was decided. Create nothing before the owner's OK. After it, build one block at a time: show what is ready, say what is next and what you need, and wait for the OK, until "done" is checked in front of the owner.
 2. `<ROOT>\shared\` exists? Reuse it. If not, create it and `shared\backups\`, and copy this kit's `templates/shared/` and this `AGENTS.md` in.
 3. Create `<ROOT>\<project>\` and `<project>\backups\`, and copy `templates/project/` in. Never overwrite a file that exists.
 4. PROJECT_INSTRUCTIONS.md has two halves. Part 1 (the system) is copied: from another project's instructions under ROOT if one exists, otherwise from the template. Part 2 (this project) is written from the prompt (verbatim) and the approved proposal; unknowns stay `<placeholders>`, gaps you fill from the work.

@@ -1,6 +1,6 @@
 ---
 name: harness-kickstart
-description: 'Turn the owner''s first prompt ("I want to make a webpage for...") into a project with memory on disk: propose it, then create its instructions, plan and files. Also on "kickstart".'
+description: 'Use FIRST when asked to make a page, site, store or app ("quero uma página para o meu pet shop"): propose the project, wait for the OK, then guide it step by step to the end. Also on "kickstart".'
 ---
 
 # harness-kickstart
@@ -12,9 +12,10 @@ Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Uploaded to Claude 
 
 ## 1. From the prompt to a proposal
 - Read the prompt. Clear enough to tell what is being built? Propose now. If not, clarify what you need the way you always would; do not assume.
-- A small one-off request does not need a project: say so and just do it. Suggest a project when the work is bigger than one session.
+- A text, an answer, a quick fix: no project, just do it. Something people will use (a page, a store, an app, a course) is a project, even when you could build a first version in one go: building it at once skips what the owner never got to say.
 - The proposal, in the chat, short: the project's name; what it delivers and what "done" looks like; the first plan in blocks (what each block delivers); where it will live; and the cost line: "These instructions load at the start of every session: about <N> tokens. In exchange I stop searching for files and past errors, and stop guessing what you already decided." N = characters of the instructions ÷ 4; measure, do not guess.
-- The owner approves or corrects. Nothing is created before the OK.
+- Say where it starts: the first block, and what you need from the owner for it, if anything.
+- The owner approves or corrects. Nothing is created before the OK: no file, no page, no artifact.
 
 ## 2. The instructions
 - **Part 1 (the system):** copied, never written. From another project's PROJECT_INSTRUCTIONS.md under ROOT when one exists (it carries the owner's adjustments); otherwise from `<KIT>/templates/project/PROJECT_INSTRUCTIONS.md`, with the owner-wide blanks (language, tools) filled once from what you can see.
@@ -35,6 +36,12 @@ Installed as a Claude Code plugin: `${CLAUDE_PLUGIN_ROOT}/`. Uploaded to Claude 
 8. In the project's code folder (the folder the agent is opened in), add the pointer block from `<KIT>/templates/project/POINTER.md`, filled with the full paths: at the end of `CLAUDE.md` (Claude Code loads it in every session) and of `AGENTS.md` (Copilot, Cursor, Codex). Create the file if it does not exist; never rewrite an existing one.
 9. Add a section for this project to `shared\index.md` and register every file you created, full path.
 10. Tell the owner the word that starts every session: "Boot." From here the cascade runs (PROJECT_INSTRUCTIONS.md, MARK_CASCADE).
+
+## 4. Guide it to the end
+- Right after the OK, build block 1. The owner came for the page, not for the files: in Claude chat without a connected folder, build first and hand the memory files over together at the close (harness-close).
+- One block at a time. At the end of each: what is ready (show it), what is next, what you need from the owner. Then wait for the OK.
+- What you do not know (name, phone, prices) stays a marked gap in the work; ask for it in the block that needs it.
+- The project ends when "done", as written in the proposal, is checked in front of the owner. Until then, every reply says which block we are in.
 
 ## Yours, not the owner's
 - The system: structure, files, folders, where each thing goes. It comes with the kit.

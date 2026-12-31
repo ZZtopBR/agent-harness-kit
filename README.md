@@ -32,10 +32,11 @@ Always-on cost: about 355 tokens per session (`claude plugin details`). Then say
 
 claude.ai or Claude Desktop, no terminal:
 
-1. Settings → Capabilities: turn on **"Code execution and file creation"**.
-2. Download the five ZIPs in [`chat/`](chat/).
-3. Customize → Skills → "+" → Create skill → **Upload a skill**, one ZIP at a time.
-4. In any chat: *"I want to make a webpage for my shop."*
+1. In the left sidebar: **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, and paste `ZZtopBR/agent-harness-kit`.
+2. In **Discover**, find `agent-harness-kit` and click **Add**. The five skills come in at once.
+3. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders by WhatsApp."* Claude answers with the plan, waits for your OK and guides you step by step.
+
+If it starts building without showing a plan, begin with the word *"Kickstart."*
 
 With a connected folder (Claude Desktop), the files live on disk. On the web, the agent hands them over as downloads for your project's knowledge. Details: [`docs/claude-chat.md`](docs/claude-chat.md).
 
@@ -44,7 +45,7 @@ With a connected folder (Claude Desktop), the files live on disk. On the web, th
 ![The cascade: your prompt, kickstart, PROJECT_INSTRUCTIONS and the plan; while working the agent files what you say into decisions, what it does into the agenda and processes, errors into troubleshooting and new files into the index; at close it writes resume.md and the next Boot picks up the next block](assets/cascade.png)
 
 1. **You ask.** *"I want to make a webpage for my shop."* In any chat.
-2. **Kickstart proposes** the project, its instructions and the first plan. You approve; it creates the files. The structure comes with the kit: nobody asks you about folders.
+2. **Kickstart proposes** the project, its instructions and the first plan. You approve; it builds one block at a time, shows it and waits for your OK. The structure comes with the kit: nobody asks you about folders.
 3. **It works and files everything.** A rule, a choice or a correction goes to `decisions`. What it does goes to the `agenda`, your words verbatim. A task with steps becomes a process. An error goes to `troubleshooting`, shared by all your projects. A new file goes to the `index`.
 4. **Close, then Boot.** `resume.md` says where to pick up. The next session reads the files, not the old chat.
 

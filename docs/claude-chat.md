@@ -2,20 +2,24 @@
 
 The five skills work in the chat too. What changes is where the memory files live, because a chat's sandbox does not keep files after the session.
 
-## Install (once, about 3 minutes)
+## Install (once, about 1 minute)
 
-1. Turn on code execution: **Settings → Capabilities → "Code execution and file creation"**. On Team and Enterprise plans an owner enables skills for the organization. Skills need it; without it they show greyed out.
-2. Download the five ZIPs from [`chat/`](../chat/): `harness-kickstart.zip`, `harness-boot.zip`, `harness-record.zip`, `harness-error.zip`, `harness-close.zip`.
-3. **Customize → Skills → "+" → Create skill → Upload a skill.** Upload one ZIP at a time.
+1. In the left sidebar, open **Plugins** (it used to be called **Customize**).
+2. **Add** → **Add marketplace** → **Add from a repository**, and paste `ZZtopBR/agent-harness-kit`.
+3. In **Discover**, find `agent-harness-kit` and click **Add**. The five skills come in at once, with their templates.
+4. The skills create files, so **Settings → Capabilities → "Code execution and file creation"** has to be on.
 
-`harness-kickstart.zip` carries the templates and `AGENTS.md` inside it, because an uploaded skill cannot see the rest of this repository.
+### Without the Plugins menu
+
+Download the five ZIPs from [`chat/`](../chat/): `harness-kickstart.zip`, `harness-boot.zip`, `harness-record.zip`, `harness-error.zip`, `harness-close.zip`. Then **Customize → Skills → "+" → Create skill → Upload a skill**, one ZIP at a time. `harness-kickstart.zip` carries the templates and `AGENTS.md` inside it, because an uploaded skill cannot see the rest of this repository.
 
 ## Start a project
 
-1. In any chat, say what you want to build: *"I want to make a webpage for my shop."*
+1. In a new chat, say what you want: *"I want a webpage for my pet shop, with orders by WhatsApp."* If Claude starts building without showing a plan, begin with the word *"Kickstart."*
 2. The kickstart proposes the project: what it delivers, the first plan in blocks, and what the instructions cost in tokens. You approve or correct.
-3. It writes `PROJECT_INSTRUCTIONS.md` in two halves. Create a **Project** in Claude and paste them into the project's instructions.
-4. From then on, start every chat in that project with: *"Boot."*
+3. It builds one block at a time: shows what is ready, says what is next, and waits for your OK.
+4. For the memory, it writes `PROJECT_INSTRUCTIONS.md` in two halves. Create a **Project** in Claude and paste them into the project's instructions.
+5. From then on, start every chat in that project with: *"Boot."*
 
 ## Where the files live
 
@@ -28,10 +32,11 @@ Without a folder, the memory is as current as the last files you replaced. The s
 
 ## Sources
 
+- [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) (menu path)
 - [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) (upload format, menu path)
 - [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills) (plans, code execution setting)
 
-Menu names change over time; if one is not where this page says, the two pages above are the reference.
+Menu names change over time; if one is not where this page says, the pages above are the reference.
 
 ## Rebuild the ZIPs
 
