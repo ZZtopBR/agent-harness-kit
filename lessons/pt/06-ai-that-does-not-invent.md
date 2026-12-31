@@ -6,6 +6,8 @@
 
 ![Fatos voam de um painel com etiquetas para os campos de um formulário; o campo sem fato vira um ponto de interrogação que chega até uma pessoa.](../../assets/lessons/pt/06.webp)
 
+**[Veja o vídeo](https://x.com/trustforgesol/status/2138017937902411929)**
+
 ## O que você aprende
 Como impedir que a IA preencha buraco com fato inventado quando escreve em seu nome.
 

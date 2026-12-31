@@ -6,6 +6,8 @@
 
 ![Um botão espera embaixo de um vidro: a prévia acende um código, uma ordem é encaixada, o vidro sobe e só então a mão do robô aperta.](../../assets/lessons/pt/04.webp)
 
+**[Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2138425530105905294)**
+
 ## O que você aprende
 Como deixar a IA operar um aplicativo de verdade por meio de ferramentas (um servidor MCP) sem que ela aja por conta própria.
 

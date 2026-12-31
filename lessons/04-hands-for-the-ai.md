@@ -6,6 +6,8 @@
 
 ![A button waits under glass: the preview lights a code, an order is inserted, the glass lifts and only then a robot hand presses it.](../assets/lessons/04.webp)
 
+**[Watch the video](https://x.com/trustforgesol/status/2138425530105905294)**
+
 ## What you learn
 How to let an agent operate a real application through tools (an MCP server) without letting it act on its own.
 

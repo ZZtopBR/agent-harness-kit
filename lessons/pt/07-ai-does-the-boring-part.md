@@ -6,6 +6,8 @@
 
 ![Uma enxurrada de envelopes cai numa peneira: o ruído passa direto, e só os que brilham ficam e pousam na mesa.](../../assets/lessons/07.webp)
 
+**[Veja o vídeo](https://x.com/trustforgesol/status/2138380544257782028)**
+
 ## O que você aprende
 Como fazer a IA ler as suas caixas de e-mail de tempos em tempos e contar só o que precisa de você.
 

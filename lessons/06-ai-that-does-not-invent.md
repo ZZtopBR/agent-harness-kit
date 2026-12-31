@@ -6,6 +6,8 @@
 
 ![Facts fly from a labelled panel into the fields of a form; the field with no fact becomes a question mark that lands on a person.](../assets/lessons/06.webp)
 
+**[Watch the video (in Portuguese)](https://x.com/trustforgesol/status/2138017937902411929)**
+
 ## What you learn
 How to stop an agent from filling gaps with made-up facts when it writes in your name.
 

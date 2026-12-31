@@ -6,6 +6,8 @@
 
 ![A wall of test lights fills up; one stays off, gets fixed, and the counter closes at 970 of 970.](../assets/lessons/05.webp)
 
+**[Watch the video](https://x.com/trustforgesol/status/2138063145557963037)**
+
 ## What you learn
 How to make an agent prove its own code before saying "done", and how to do it from the Claude chat instead of a terminal agent.
 

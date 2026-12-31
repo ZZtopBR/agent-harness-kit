@@ -128,7 +128,7 @@ The AI says it is done. You open the screen and the button does nothing.
 4. Test against a fake, never the real thing
 5. Close with a commit, the date and the count
 
-**[Open lesson 5](05-ai-writes-and-tests.md)**
+**[Open lesson 5](05-ai-writes-and-tests.md)** · [Watch the video](https://x.com/trustforgesol/status/2138063145557963037)
 
 </details>
 </blockquote>
@@ -193,7 +193,7 @@ The AI filled in the form for you. One of the dates never existed.
 4. Save your answer once
 5. Never save a long text as a fact
 
-**[Open lesson 6](06-ai-that-does-not-invent.md)**
+**[Open lesson 6](06-ai-that-does-not-invent.md)** · [Watch the video (in Portuguese)](https://x.com/trustforgesol/status/2138017937902411929)
 
 </details>
 </blockquote>
@@ -218,7 +218,7 @@ The AI writes the text. You copy, paste, upload and click. You became its hands.
 4. Ask for the code and the order
 5. One order, one action
 
-**[Open lesson 4](04-hands-for-the-ai.md)**
+**[Open lesson 4](04-hands-for-the-ai.md)** · [Watch the video](https://x.com/trustforgesol/status/2138425530105905294)
 
 </details>
 </blockquote>
@@ -237,7 +237,7 @@ You read the whole inbox to find the three messages that matter.
 4. Let only two classes notify you
 5. Draft, show, send on your order
 
-**[Open lesson 7](07-ai-does-the-boring-part.md)**
+**[Open lesson 7](07-ai-does-the-boring-part.md)** · [Watch the video (in Portuguese)](https://x.com/trustforgesol/status/2138380544257782028)
 
 </details>
 </blockquote>

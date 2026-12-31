@@ -6,6 +6,8 @@
 
 ![Um painel de luzes de teste vai se acendendo; uma fica apagada, é consertada, e o contador fecha em 970 de 970.](../../assets/lessons/05.webp)
 
+**[Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2138063145557963037)**
+
 ## O que você aprende
 Como fazer a IA provar o próprio código antes de dizer "pronto", e como fazer isso no chat do Claude, sem usar o terminal.
 

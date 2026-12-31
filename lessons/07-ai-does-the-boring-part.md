@@ -6,6 +6,8 @@
 
 ![A flood of envelopes falls into a sieve: the noise goes through and only the glowing ones stay and land on the desk.](../assets/lessons/07.webp)
 
+**[Watch the video (in Portuguese)](https://x.com/trustforgesol/status/2138380544257782028)**
+
 ## What you learn
 How to have an agent read your mailboxes on a schedule and tell you only what needs you.
 

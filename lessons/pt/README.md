@@ -128,7 +128,7 @@ A IA diz que está pronto. Você abre a tela e o botão não faz nada.
 4. Teste contra um dublê, nunca de verdade
 5. Feche com commit, data e contagem
 
-**[Abrir a lição 5](05-ai-writes-and-tests.md)**
+**[Abrir a lição 5](05-ai-writes-and-tests.md)** · [Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2138063145557963037)
 
 </details>
 </blockquote>
@@ -193,7 +193,7 @@ A IA preencheu o formulário por você. Uma das datas nunca existiu.
 4. Guarde a sua resposta uma vez
 5. Nunca guarde texto longo como fato
 
-**[Abrir a lição 6](06-ai-that-does-not-invent.md)**
+**[Abrir a lição 6](06-ai-that-does-not-invent.md)** · [Veja o vídeo](https://x.com/trustforgesol/status/2138017937902411929)
 
 </details>
 </blockquote>
@@ -218,7 +218,7 @@ A IA escreve o texto. Você copia, cola, sobe e clica. Você virou as mãos dela
 4. Exija o código e a ordem
 5. Uma ordem, uma ação
 
-**[Abrir a lição 4](04-hands-for-the-ai.md)**
+**[Abrir a lição 4](04-hands-for-the-ai.md)** · [Veja o vídeo (em inglês)](https://x.com/trustforgesol/status/2138425530105905294)
 
 </details>
 </blockquote>
@@ -237,7 +237,7 @@ Você lê a caixa de entrada inteira para achar as três mensagens que importam.
 4. Só duas classes avisam você
 5. Rascunho, mostra, e só sai com a sua ordem
 
-**[Abrir a lição 7](07-ai-does-the-boring-part.md)**
+**[Abrir a lição 7](07-ai-does-the-boring-part.md)** · [Veja o vídeo](https://x.com/trustforgesol/status/2138380544257782028)
 
 </details>
 </blockquote>
