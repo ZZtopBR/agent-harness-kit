@@ -18,7 +18,9 @@ Click a step to open or close it.
 <details open>
 <summary><b>1. Transcribe with a time for every word</b></summary>
 
-On your own machine, so the recording never leaves it. The time of each word is what lets the cut be made later without anyone hunting for it.
+On your own machine, so the recording never leaves it: Claude receives only the text. The time of each word is what lets the cut be made later without anyone hunting for it.
+
+A long recording takes a few minutes. Claude says the work goes on; ask "is it ready?" a little later. Leave the app open.
 
 **Avoid:** a transcript with one time per paragraph. It says what was said, not where to cut.
 
@@ -61,20 +63,23 @@ Every suggestion comes with the three. The exact words let you judge by reading,
 <details>
 <summary><b>4. You pick, the cut comes from the times</b></summary>
 
-You choose from the table. The cut is made from the start and end times, not by hand.
+You choose from the table. The cut is made from the start and end times, not by hand, and it always lands on the edge of a word, never in the middle.
 
 </details>
 
 <details>
 <summary><b>5. Listen to the edges</b></summary>
 
-Before publishing, hear the first and the last second of each cut. If a word was eaten, move the time a little and cut again.
+Before publishing, hear the first and the last second of each cut. If it feels tight or something is left over, change the time and cut again.
 
 </details>
 
-## Set it up (2 steps)
-1. Install [video-tools-mcp](https://github.com/ZZtopBR/video-tools-mcp), which transcribes and cuts on your own computer, and put the recordings in its folder.
-2. Paste this in the chat, with the name of the video:
+## Set it up (4 steps)
+You need the Claude app on your computer (Windows or Mac). The tool is free, with no sign-up.
+1. Download [video-tools.mcpb](https://github.com/ZZtopBR/video-tools-mcp/raw/main/desktop-extension/video-tools.mcpb). It is one file, with the tool inside.
+2. Open the file. Claude shows a window: click **Install** and choose the folder where your recordings are. (If nothing opens: in the app, **Settings > Extensions > Advanced settings > Install Extension...** and pick the file.)
+3. Use a short, one-minute video the first time. Only then does it download the program that listens (Whisper), which is large.
+4. Put your recording in the folder and paste this in the chat, with the name of the video:
 ```markdown
 Transcribe interview.mp4 with the times. Then find the passages of up to 60 seconds that stand alone: a claim, a reason and an ending. Give me a table with start, end, seconds, first words and why it stands alone, best first. Quote the exact words. Do not cut anything before I choose.
 ```
@@ -94,6 +99,7 @@ Take one line of the table, go to that time in the video and listen. The words h
 
 | What happens | What to do |
 |---|---|
+| Claude says it is still transcribing | That is normal with a long recording. Ask "is it ready?" in a few minutes, without closing the app. |
 | Names come out wrong in the transcript | Give it the list of names and terms before it starts, and ask it to correct only those. |
 | Every suggestion sounds the same | Ask for five on different subjects, each with a different opening. |
 | The cut starts in the middle of a sentence | Ask it to start at the first word of the sentence, using the time of that word. |
