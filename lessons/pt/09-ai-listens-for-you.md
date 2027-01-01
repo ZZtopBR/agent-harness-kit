@@ -20,7 +20,7 @@ Clique num passo para abrir ou fechar.
 
 No seu próprio computador, para a gravação nunca sair dele: o Claude recebe só o texto. O tempo de cada palavra é o que deixa o corte ser feito depois sem ninguém sair caçando.
 
-Gravação longa leva alguns minutos. O Claude avisa que o trabalho continua; daqui a pouco, pergunte "já terminou?". Deixe o aplicativo aberto.
+Gravação longa demora um pouco: uma aula de 23 minutos levou 13 num notebook comum. O Claude avisa que o trabalho continua; quando você perguntar "já terminou?", ele diz quanto já ouviu. Deixe o aplicativo aberto.
 
 **Evite:** texto com um tempo só por parágrafo. Ele diz o que foi falado, mas não onde cortar.
 

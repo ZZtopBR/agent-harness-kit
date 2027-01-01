@@ -20,7 +20,7 @@ Click a step to open or close it.
 
 On your own machine, so the recording never leaves it: Claude receives only the text. The time of each word is what lets the cut be made later without anyone hunting for it.
 
-A long recording takes a few minutes. Claude says the work goes on; ask "is it ready?" a little later. Leave the app open.
+A long recording takes a while: a 23-minute class took 13 minutes on an ordinary laptop. Claude says the work goes on; when you ask "is it ready?", it tells how much it has heard so far. Leave the app open.
 
 **Avoid:** a transcript with one time per paragraph. It says what was said, not where to cut.
 
