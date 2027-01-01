@@ -6,6 +6,19 @@
 
 ![Screens pass on a conveyor under a scanner: the good ones get a check mark, the broken one is lifted off the line and sent back.](../assets/lessons/02.webp)
 
+## Start now: the file that teaches Claude to test
+**[Download `test-my-site.md`](../files/test-my-site.md)**: open the link, then choose **Download raw file** (the down arrow above the text). Free, with no sign-up.
+
+1. Open a new conversation in Claude and attach the file.
+2. Attach your page too. Don't have one yet? Say in one sentence what page you want.
+3. Write: **Test my site with this file.**
+
+Claude writes twenty things that must work, opens the page at phone size, tests them one by one, fixes what failed and tests all twenty again. The list from Nilo's Barbershop, the case in the video, is in the file as an example.
+
+**What to expect:** Claude tests what is on the list; read it and add what your customers use most. If your Claude has no browser to open the page, it says so and hands you the short list of what to check on your phone.
+
+The rest of this lesson shows how to do the same in a bigger project, with code and a team.
+
 ## What you learn
 A review loop where the agent opens and checks every screen it built before a human looks at it.
 

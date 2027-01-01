@@ -6,6 +6,19 @@
 
 ![Telas passam numa esteira embaixo de um leitor: as boas ganham um visto, a quebrada é tirada da linha e mandada de volta.](../../assets/lessons/pt/02.webp)
 
+## Começar agora: o arquivo que ensina o Claude a testar
+**[Baixar `testa-o-meu-site.md`](../../files/testa-o-meu-site.md)**: toque no link e depois em **Download raw file** (a seta para baixo, no alto do texto). De graça e sem cadastro.
+
+1. Abra uma conversa nova no Claude e anexe o arquivo.
+2. Anexe também a sua página. Ainda não tem? Diga em uma frase a página que você quer.
+3. Escreva: **Testa o meu site com este arquivo.**
+
+O Claude escreve vinte coisas que têm que funcionar, abre a página em tamanho de celular, testa uma por uma, conserta o que falhou e testa as vinte de novo. A lista da Barbearia do Nilo, o caso do vídeo, está no arquivo, como exemplo.
+
+**O que esperar:** o Claude testa o que está na lista; leia a lista e acrescente o que o seu cliente mais usa. Se o seu Claude não tiver um navegador para abrir a página, ele avisa e entrega a lista curta do que conferir no seu celular.
+
+O resto desta lição mostra como fazer o mesmo num projeto maior, com programa e equipe.
+
 ## O que você aprende
 Um ciclo de conferência em que a IA abre e confere cada tela que montou antes de uma pessoa olhar.
 
