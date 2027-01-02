@@ -6,6 +6,21 @@
 
 ![Um feixe de luz varre seis telas escuras e transforma cada uma em contornos com nome; o contador mostra 3 no documento e 6 no design.](../../assets/lessons/pt/03.webp)
 
+## Começar agora: o arquivo que transforma o seu rabisco em página
+**[Baixar `rabisco-vira-pagina.md`](../../files/rabisco-vira-pagina.md)**: toque no link e depois em **Download raw file** (a seta para baixo, no alto do texto). De graça e sem cadastro.
+
+1. Desenhe a sua página num papel: textos, preços, botões, desenhos. Tire uma foto de cima, com luz.
+2. Abra uma conversa nova no Claude e anexe a foto e o arquivo.
+3. Escreva: **Vira página.**
+
+O Claude numera tudo que está no papel, pergunta o que não conseguiu ler, espera o seu ok e só então monta. No fim ele conta de novo: no papel e na página tem que dar o mesmo número.
+
+**O caso do vídeo:** a Nina, a sorveteria e o guardanapo são de demonstração; a leitura e a página foram feitas de verdade. Dezenove coisas no papel, dezenove na página, e um preço coberto por uma gota que o Claude perguntou em vez de chutar.
+
+**O que esperar:** confira a lista com o papel antes de dizer ok, porque ele pode ler uma letra errada. A página sai também na conta gratuita. Para mandar por link a outras pessoas, hoje o Claude [pede plano pago](https://support.claude.com/en/articles/9547008-publish-and-share-artifacts); na gratuita, baixe a página em arquivo HTML e ponha no seu site.
+
+O resto desta lição é para quem já tem o design pronto num programa, como o Figma. Aí a foto não serve: a IA lê o arquivo do design como dados. A ideia é a mesma: primeiro a lista, depois a página.
+
 ## O que você aprende
 Como fazer a IA ler um arquivo de design como dados (telas, nomes, componentes) e avisar onde ele está diferente do que foi pedido.
 

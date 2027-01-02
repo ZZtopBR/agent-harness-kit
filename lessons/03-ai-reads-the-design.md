@@ -6,6 +6,21 @@
 
 ![A beam sweeps six dark screens and turns each one into named outlines; the counter shows 3 in the specification and 6 in the design.](../assets/lessons/03.webp)
 
+## Start now: the file that turns your sketch into a page
+**[Download `sketch-to-page.md`](../files/sketch-to-page.md)**: open the link, then click **Download raw file** (the down arrow at the top of the text). Free, no sign-up.
+
+1. Sketch your page on paper: words, prices, buttons, drawings. Take a photo from above, in good light.
+2. Open a new chat in Claude and attach the photo and the file.
+3. Write: **Make it a page.**
+
+Claude numbers everything on the paper, asks about what it couldn't read, waits for your ok, and only then builds. At the end it counts again: the paper and the page must give the same number.
+
+**The case in the video:** Nina, the shop and the napkin are a demonstration; the reading and the page were really done, in Portuguese. Nineteen things on paper, nineteen on the page, and one price covered by a drop that Claude asked about instead of guessing.
+
+**What to expect:** check the list against the paper before you say ok, because it can misread a letter. You get the page on the free plan too. To send it to other people as a link, Claude today [asks for a paid plan](https://support.claude.com/en/articles/9547008-publish-and-share-artifacts); on the free plan, download the page as an HTML file and put it on your own site.
+
+The rest of this lesson is for a design that already lives in a program such as Figma. There a photo won't do: the AI reads the design file as data. The idea is the same: first the list, then the page.
+
 ## What you learn
 How to have an agent read a design file as data (frames, names, components) and report where the build differs from the specification.
 

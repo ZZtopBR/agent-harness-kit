@@ -99,6 +99,7 @@ The memory lives on disk, in two levels: one `shared/` folder for every project,
 | [`docs/bell.md`](docs/bell.md) | Long jobs notify the agent when they end; [`extras/bell/bell.ps1`](extras/bell/bell.ps1) for Claude Desktop on Windows (optional, not tested in this English form) | Before a job over 2 minutes |
 | [`files/test-my-site.md`](files/test-my-site.md) | One file to attach in Claude: it writes the list, tests your page like a customer, fixes and tests again; also [in Portuguese](files/testa-o-meu-site.md) | Before your page meets its first customer |
 | [`files/tidy-my-instructions.md`](files/tidy-my-instructions.md) | One file to attach in Claude: it turns long instructions into one page of rules and a few cards, and counts every line so nothing is lost; also [in Portuguese](files/arruma-as-minhas-instrucoes.md) | When your instructions got long |
+| [`files/sketch-to-page.md`](files/sketch-to-page.md) | One file to attach in Claude with a photo of your sketch: it lists everything on the paper, asks about what it could not read, builds the page and counts again; also [in Portuguese](files/rabisco-vira-pagina.md) | When your idea is still on paper |
 | [`scripts/`](scripts/) | `build_chat_zips.py` rebuilds the chat ZIPs; `check_kit.py` checks skills, plugin, ZIPs and links, on every push | After changing a skill or a template |
 
 ## Why it works
