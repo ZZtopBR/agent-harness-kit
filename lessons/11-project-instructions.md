@@ -6,6 +6,21 @@
 
 ![A scale: a thin card with rules and a map balances the cost; when documents pile on it, the scale drops and the token meter fills up.](../assets/lessons/11.webp)
 
+## Start now: the file that tidies up your instructions
+**[Download `tidy-my-instructions.md`](../files/tidy-my-instructions.md)**: open the link, then **Download raw file** (the down arrow at the top of the text). Free, no sign-up.
+
+1. Open a new chat in Claude and attach the file.
+2. Attach or paste your instructions, just as they are. Don't have any yet? Tell it, in any order, how you like things done.
+3. Write: **Tidy up my instructions with this file.**
+
+Claude numbers every line and asks one question of each: does this apply in every chat? What always applies becomes one page of rules. What applies only sometimes goes on a card, in your own words. At the end it shows the line count, which has to close at zero lost, and tells you where things go: the page in your Project's instructions, the cards in its files. The free Claude plan has Projects too, [up to five](https://support.claude.com/en/articles/9517075-what-are-projects).
+
+**The case in the video:** Tania and her guesthouse are made up; the sorting was really done. 164 lines became twelve rules and five cards, and no line was lost.
+
+**What to expect:** the page helps a lot, but it can't guarantee everything. Read anything that must not go wrong before you send it. In chat, [the Project's files also count](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects) toward what Claude reads in each conversation: the cards keep things in order, they don't make it cheaper.
+
+The rest of this lesson shows how to do the same in a bigger project, with one file per subject.
+
 ## What you learn
 What to put in a Claude Project's instructions, what to keep out, and what it costs.
 

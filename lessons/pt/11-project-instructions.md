@@ -6,6 +6,21 @@
 
 ![Uma balança: um cartão fino com regras e um mapa equilibra o custo; quando documentos se empilham nele, a balança desce e o medidor de tokens enche.](../../assets/lessons/pt/11.webp)
 
+## Começar agora: o arquivo que arruma as suas instruções
+**[Baixar `arruma-as-minhas-instrucoes.md`](../../files/arruma-as-minhas-instrucoes.md)**: toque no link e depois em **Download raw file** (a seta para baixo, no alto do texto). De graça e sem cadastro.
+
+1. Abra uma conversa nova no Claude e anexe o arquivo.
+2. Anexe ou cole as suas instruções, do jeito que estão. Ainda não tem? Conte, sem ordem nenhuma, como você gosta que as coisas sejam feitas.
+3. Escreva: **Arruma as minhas instruções com este arquivo.**
+
+O Claude numera cada linha e faz uma pergunta a cada uma: isto vale em toda conversa? O que vale sempre vira uma página de regras. O que vale só às vezes vai para uma ficha, com as suas palavras. No fim ele mostra a conta das linhas, que tem que fechar em zero perdidas, e diz onde pôr: a página nas instruções do seu Projeto, as fichas nos arquivos dele. A conta gratuita do Claude também tem Projetos, [até cinco](https://support.claude.com/en/articles/9517075-what-are-projects).
+
+**O caso do vídeo:** a Tânia e a pousada são de demonstração; a separação foi feita de verdade. De 164 linhas saíram doze regras e cinco fichas, e nenhuma linha se perdeu.
+
+**O que esperar:** a página ajuda muito, mas não garante tudo. O que não pode dar errado, leia antes de mandar. No chat, [os arquivos do Projeto também contam](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects) no que o Claude lê em cada conversa: as fichas deixam tudo em ordem, não deixam mais barato.
+
+O resto desta lição mostra como fazer o mesmo num projeto maior, com um arquivo para cada assunto.
+
 ## O que você aprende
 O que pôr nas instruções de um Projeto do Claude, o que deixar de fora e quanto isso custa.
 
